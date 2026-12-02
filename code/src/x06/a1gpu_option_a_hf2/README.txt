@@ -1,0 +1,1 @@
+PI-authorized single retry after the first Option A stopped in metadata validation before repair or kernel execution. Uses a new evidence directory. No TF build changes, no CPU venv changes, no dataset download. Stops on any failure. Prior evidence retained.

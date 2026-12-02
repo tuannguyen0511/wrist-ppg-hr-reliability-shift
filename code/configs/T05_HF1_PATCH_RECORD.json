@@ -1,0 +1,13 @@
+{
+  "project_id": "NCHU_5090_A01",
+  "task_id": "NCHU_5090_A01-T05-HF1",
+  "reason": "S7 hotfix provenance search matched T04_HF6_HF1_PATCH_RECORD.json when looking up T04-HF6; substring matching caused false reason conflict",
+  "patch_class": "PRESENTATION_METADATA_LOOKUP_ONLY",
+  "allowed_change": "src/t05/generate.py S7 exact patch-record filename resolution and task_id verification; add synthetic regression tests",
+  "frozen_inputs": "UNCHANGED: T03 10/10, T03B 28/28, T04 14/14, T04_HF6 6/6, G2 20/20",
+  "original_generate_sha256": "b3b7fc1c7f85c89b84ee132c49e22e360a2a6b1a5484eb81e0cba48751476dc4",
+  "output_policy": "NEW_ONLY; existing T05 incomplete staging discarded by original finally; never overwrite completed outputs",
+  "raw_file_access": "PROHIBITED",
+  "scientific_changes": false,
+  "license_or_upload_actions": "NONE"
+}

@@ -1,0 +1,45 @@
+PROJECT=NCHU_5090_A01, TASK=X07-A
+ANALYSIS_CLASS=EXPLORATORY_POST_G3
+SYNTHETIC_ONLY=YES
+=== VERIFIED INPUT MANIFEST ===
+ADDENDUM_D.md: OK
+ORDER.md: OK
+SCHEMA.md: OK
+frozen/configs/t03_requirements.lock: OK
+frozen/outputs/T03/loso_folds.json: OK
+frozen/outputs/T03/model_final.json: OK
+frozen/outputs/T03/thresholds.json: OK
+frozen/src/t03/algorithms.py: OK
+frozen/src/t03/pipeline.py: OK
+=== SANDBOX VERSIONS (NOT PRODUCTION PINS) ===
+python=3.13.5
+numpy=2.3.5
+scipy=1.17.0
+pandas=2.2.3
+scikit-learn=1.8.0
+joblib=1.5.3
+threadpoolctl=3.6.0
+=== ACTUAL SYNTHETIC UNIT TEST OUTPUT ===
+test_csv_schema_and_nan (__main__.Tests.test_csv_schema_and_nan) ... ok
+test_determinism_and_model (__main__.Tests.test_determinism_and_model) ... ok
+test_existing_output_refusal (__main__.Tests.test_existing_output_refusal) ... ok
+test_fold_count_mismatch (__main__.Tests.test_fold_count_mismatch) ... ok
+test_nearest_weighted_bruteforce (__main__.Tests.test_nearest_weighted_bruteforce) ... ok
+test_path_blocker (__main__.Tests.test_path_blocker) ... ok
+test_project_check (__main__.Tests.test_project_check) ... ok
+test_reproduction_gate_pass_and_failure (__main__.Tests.test_reproduction_gate_pass_and_failure) ... ok
+test_tied_tau_fallback (__main__.Tests.test_tied_tau_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.275s
+
+OK
+EXPECTED_SYNTHETIC_AUDIT_DENIALS=9; UNEXPECTED_DENIALS=0
+=== STATIC PARSE ===
+run_x07a.py AST_PASS
+launch_x07a.py AST_PASS
+test_x07a.py AST_PASS
+LOCKED_WINDOWS_ENVIRONMENT_TEST=PENDING_PC
+REAL_SOURCE_REPRODUCTION=PENDING_PC
+REAL_HGB_FIT_AND_DETERMINISM=PENDING_PC
+REAL_TAU_AND_COVERAGE=PENDING_PC

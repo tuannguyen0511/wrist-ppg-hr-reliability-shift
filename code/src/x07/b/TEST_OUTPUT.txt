@@ -1,0 +1,25 @@
+FROZEN_ENGINE_IMPORT_AUDIT_PASS UNEXPECTED_DENIALS=0
+test_bad_authorization_or_lock_hash (__main__.Tests.test_bad_authorization_or_lock_hash) ... ok
+test_draw_hashes_and_engine (__main__.Tests.test_draw_hashes_and_engine) ... SYNTHETIC_REAL_HF6_MIXED_PASS
+ok
+test_empty_retained_no_performance_stop (__main__.Tests.test_empty_retained_no_performance_stop) ... ok
+test_end_to_end_synthetic (__main__.Tests.test_end_to_end_synthetic) ... SYNTHETIC_END_TO_END_81_GRID_36_ZERO_486_RETAINED_12_FLAGS_PASS
+SYNTHETIC_ACTUAL_RUNNER_PUBLISH_AUDIT_8_HASHES_PASS
+ok
+test_existing_output_and_report (__main__.Tests.test_existing_output_and_report) ... ok
+test_flags_boundaries (__main__.Tests.test_flags_boundaries) ... ok
+test_one_to_one_join_failure (__main__.Tests.test_one_to_one_join_failure) ... ok
+test_path_blocker (__main__.Tests.test_path_blocker) ... ok
+test_project_guard (__main__.Tests.test_project_guard) ... ok
+test_regression_stops_before_hgb (__main__.Tests.test_regression_stops_before_hgb) ... SYNTHETIC_REGRESSION_2916_PLUS_36_AND_STOP_BEFORE_HGB_PASS
+ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 9.481s
+
+OK
+
+INPUT_MANIFEST_PASS=14/14
+DRAW_HASHES_PASS=2/2
+AST_PASS=3/3
+SANDBOX_VERSIONS={'python': '3.13.5', 'numpy': '2.3.5', 'pandas': '2.2.3', 'scipy': '1.17.0', 'scikit-learn': '1.8.0', 'joblib': '1.5.3', 'threadpoolctl': '3.6.0'}

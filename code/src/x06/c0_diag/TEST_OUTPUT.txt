@@ -1,0 +1,16 @@
+test_all_weights_including_nontrainable (__main__.Tests.test_all_weights_including_nontrainable) ... ok
+test_c0_source_lock (__main__.Tests.test_c0_source_lock) ... C0_PREFLIGHT_SOURCE_LOCK_PASS; NO_MODEL_SAVE_OR_BRIDGE_CALLS
+ok
+test_diff_shape_and_finite (__main__.Tests.test_diff_shape_and_finite) ... ok
+test_graph_flags_and_clone_config (__main__.Tests.test_graph_flags_and_clone_config) ... ok
+test_mc_summary_inclusive_and_sample_sd (__main__.Tests.test_mc_summary_inclusive_and_sample_sd) ... ok
+test_preflight_stop (__main__.Tests.test_preflight_stop) ... ok
+test_prior_refit_exact_upstream (__main__.Tests.test_prior_refit_exact_upstream) ... EXACT_UPSTREAM_PRIOR_REFIT_SYNTHETIC_PASS; LSTM_SOURCE_FLAGS_PASS
+ok
+test_stage_recheck_no_writes (__main__.Tests.test_stage_recheck_no_writes) ... ok
+test_verdict_exact_and_boundaries (__main__.Tests.test_verdict_exact_and_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.070s
+
+OK

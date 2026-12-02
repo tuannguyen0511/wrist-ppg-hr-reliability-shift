@@ -1,0 +1,106 @@
+[
+  {
+    "identifier": "T02-HF1",
+    "reason": "GalaxyPPG classify_file misidentified the device folder; frozen T02 source audited in shadow only.",
+    "impact_class": "TECHNICAL_CLASSIFICATION_CORRECTION",
+    "source_archive": "NCHU_5090_A01_T02_HF1_INSTALL_RUN.zip",
+    "source_archive_sha256": "5f53a896c17dd40291c73c87c1a897a4718f51bef9de1fd0353046ddd8c63e3d",
+    "source_member": "README_RUN.md"
+  },
+  {
+    "identifier": "T02-HF2",
+    "reason": "Clock and timestamp diagnostic following HF1; no stored timestamp correction or HR/error estimation.",
+    "impact_class": "DIAGNOSTIC_ONLY",
+    "source_archive": "NCHU_5090_A01_T02_HF2_CLOCK_DIAGNOSTIC_INSTALL_RUN.zip",
+    "source_archive_sha256": "0f09065c9f2177d9cc06e9325e4626a6abc41f6d58f89679fdaa9d9cd9be62ab",
+    "source_member": "README_RUN.md"
+  },
+  {
+    "identifier": "T02-HF3",
+    "reason": "Director-ordered G0 derived UTC, ACC, ECG and license evidence audit; no HR/SQI estimation.",
+    "impact_class": "DERIVED_TECHNICAL_AUDIT",
+    "source_archive": "NCHU_5090_A01_T02_HF3_INSTALL_RUN.zip",
+    "source_archive_sha256": "3c5fa21a1022cecc4557660ce30b16330d6a303bd0f28441b28ba0aa8c1e3a65",
+    "source_member": "README_RUN.md"
+  },
+  {
+    "identifier": "T02-HF4",
+    "reason": "Director-ordered frozen ECG technical patch plus ACC transition boundary audit.",
+    "impact_class": "ECG_TECHNICAL_CORRECTION",
+    "source_archive": "NCHU_5090_A01_T02_HF4_INSTALL_RUN.zip",
+    "source_archive_sha256": "4a3e23ace7461888abab1d2536cda056f060805826e245414d6c4dcc6facb161",
+    "source_member": "README_RUN.md"
+  },
+  {
+    "identifier": "T03-HF1",
+    "reason": "Immutable T03 resume audit changed with generated files; B4 STOP replay CSV header order differed after sorted checkpoint JSON.",
+    "impact_class": "TECHNICAL_RESUME_CORRECTION",
+    "source_archive": "NCHU_5090_A01_T03_HF1_INSTALL_RUN.zip",
+    "source_archive_sha256": "21aad1501b68e6bfdbdd5da46d5a258bf79856d08f82f9b94fd7d6b480d9256f",
+    "source_member": "README_RUN.md"
+  },
+  {
+    "identifier": "T03B-HF1",
+    "reason": "run_t03b.sh selected global Python lacking scikit-learn instead of the frozen T03 scientific environment.",
+    "impact_class": "TECHNICAL_ENVIRONMENT_CORRECTION",
+    "source_archive": "NCHU_5090_A01_T03B_HF1_INSTALL_RUN.zip",
+    "source_archive_sha256": "11680d21342bb77c1d7c2147be30a960694862b24641e59ebec2e1cd27fc082e",
+    "source_member": "README_RUN.md"
+  },
+  {
+    "identifier": "T04-HF1",
+    "reason": "CLI try: sys.exit(main()) caught SystemExit(0) as BaseException, converting preflight PASS into exit 21.",
+    "impact_class": "TECHNICAL_ONLY",
+    "source_archive": "NCHU_5090_A01_T04_HF1_INSTALL_RUN.zip",
+    "source_archive_sha256": "377dae153113dce2a18a44face5fa2b584b0f880cc345cdd1fa5faba4ecf7a7f",
+    "source_member": "configs/T04_HF1_PATCH_RECORD.json"
+  },
+  {
+    "identifier": "T04-HF2",
+    "reason": "README green LED wavelength was incorrectly treated as a CSV field name",
+    "impact_class": "TECHNICAL_ONLY",
+    "source_archive": "NCHU_5090_A01_T04_HF2_INSTALL_RUN.zip",
+    "source_archive_sha256": "3c65160ac68531888f71104edabae4f54d58225c8b0ed41267d10bdfdf0c09c0",
+    "source_member": "configs/T04_HF2_PATCH_RECORD.json"
+  },
+  {
+    "identifier": "T04-HF3",
+    "reason": "Source manifest verifier opened prohibited GalaxyPPG HR.csv while calculating extracted-file SHA-256, conflicting with the mandatory file-open audit guard.",
+    "impact_class": "TECHNICAL_ONLY",
+    "source_archive": "NCHU_5090_A01_T04_HF3_INSTALL_RUN.zip",
+    "source_archive_sha256": "49cba1f3d558ef4024f1e193b7c5bd6f0137bddfbc5196937125d29ed55fa6d7",
+    "source_member": "configs/T04_HF3_PATCH_RECORD.json"
+  },
+  {
+    "identifier": "T04-HF4",
+    "reason": "T03 source_arm_summary.csv has no arm field; T04 get_locked_source_point requires arm=WELCH, so all 23 subject checkpoints completed but ENDPOINTS_GRID_BOOTSTRAP failed with LOCKED_SOURCE_SUMMARY_MISSING:WELCH:NONE.",
+    "impact_class": "TECHNICAL_ONLY",
+    "source_archive": "NCHU_5090_A01_T04_HF4_INSTALL_RUN.zip",
+    "source_archive_sha256": "4a2dce34ae8f461afa3d05e95fda63bcc4b59cc2ee42625716ca25783e3c3427",
+    "source_member": "configs/T04_HF4_PATCH_RECORD.json"
+  },
+  {
+    "identifier": "T04-HF5",
+    "reason": "Stored JSON polarity list differs from in-memory tuple while ck_check compares raw Python objects",
+    "impact_class": "TECHNICAL_ONLY",
+    "source_archive": "NCHU_5090_A01_T04_HF5_INSTALL_RUN.zip",
+    "source_archive_sha256": "2ac0f3afe0959dfae305cae7d229eed8b795909cb339de27ed5f7271d8a5ea5a",
+    "source_member": "configs/T04_HF5_PATCH_RECORD.json"
+  },
+  {
+    "identifier": "T04-HF6",
+    "reason": "T04 statistics.bootstrap_p90 used numpy.searchsorted on numeric-order S1..S15; source E2 bootstrap subject lookup failed for S10..S15 and produced NaN source/cohort/total CIs",
+    "impact_class": "DERIVED_STATISTICS_ONLY",
+    "source_archive": "NCHU_5090_A01_T04_HF6_INSTALL_RUN.zip",
+    "source_archive_sha256": "84e9787b460c913183aa7d21b9b572e9fdab73319306d83b6f593883339af76e",
+    "source_member": "configs/T04_HF6_PATCH_RECORD.json"
+  },
+  {
+    "identifier": "T04-HF6-HF1",
+    "reason": "src/t04_hf6/execute.py put frozen T03 ahead of frozen T04 on sys.path; import pipeline resolved to T03 instead of T04",
+    "impact_class": "TECHNICAL_ONLY",
+    "source_archive": "NCHU_5090_A01_T04_HF6_HF1_INSTALL_RUN.zip",
+    "source_archive_sha256": "c0a634034bbcd92e5befee73e1daf52f8dc562a701fcdc0bc0adf35e4315259e",
+    "source_member": "configs/T04_HF6_HF1_PATCH_RECORD.json"
+  }
+]

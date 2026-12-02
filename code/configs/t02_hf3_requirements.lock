@@ -1,0 +1,4 @@
+# NCHU_5090_A01-T02-HF3 pinned runtime environment
+# Python >=3.11,<3.14; validated by user on Python 3.11.9
+numpy==2.2.6
+scipy==1.15.3

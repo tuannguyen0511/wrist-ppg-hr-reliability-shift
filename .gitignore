@@ -1,0 +1,16 @@
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.npy
+*.npz
+*.zip
+*.pdf
+windows_*
+*per_subject*
+*per_window*
+.venv*
+__pycache__/
+Data/
+Shared_Data/
+*.env

@@ -1,0 +1,4 @@
+# Use an existing preinstalled environment; NO dependency download during T02.
+# Compatible Python versions targeted: 3.11-3.13. Verify versions with logs.
+numpy==2.2.6
+scipy==1.15.3

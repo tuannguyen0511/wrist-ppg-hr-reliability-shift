@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+ROOT='A01_ROOT_PLACEHOLDER'
+cd "$ROOT"
+V="$HOME/.venvs/NCHU_5090_A01_x06_gpu"
+if [[ ! -x "$V/bin/python" || ! -f "$V/bin/activate_x06_cuda.sh" ]]; then
+    echo 'PREFLIGHT_FAIL=LOCKED_GPU_ENV_MISSING'
+    printf '%s\n' 'PROJECT=NCHU_5090_A01' 'TASK=X06-B1' 'MATCHED=NOT_COMMITTED' 'UNMATCHED=NOT_AVAILABLE' 'FINITE_HR_PER_SUBJECT=NOT_AVAILABLE' 'MODEL_SHA=NOT_AVAILABLE' 'RC=41'
+    exit 41
+fi
+export PYTHONUTF8=1 PYTHONIOENCODING=utf-8 PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 PYTHONUNBUFFERED=1 PYTHONHASHSEED=20261126 TF_USE_LEGACY_KERAS=1 WANDB_MODE=disabled WANDB_DISABLED=true TF_CPP_MIN_LOG_LEVEL=1
+unset CUDA_VISIBLE_DEVICES PYTHONPATH PYTHONHOME PYTHONOPTIMIZE TF_DETERMINISTIC_OPS TF_CUDNN_DETERMINISTIC
+source "$V/bin/activate_x06_cuda.sh"
+# Same A2 execution lock prevents concurrent training or B1 inference.
+exec flock -n -E 41 "$V/x06_a2_execution.lock" "$V/bin/python" src/x06/b1/run_b1.py

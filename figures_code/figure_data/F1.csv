@@ -1,0 +1,4 @@
+item,source_file,row_key,csv_record,column,source_value,factor,value,decimals,display,output_row,output_column
+DaLiA n,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""DaLiA"", ""device"": ""S""}",2,subjects,15,1,15.0,0,15,,
+Galaxy n,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_E4""}",3,subjects,23,1,23.0,0,23,,
+WESAD n,data/X04/availability_summary.csv,"{""arm"": ""WELCH"", ""cohort"": ""T_WESAD"", ""delta_e4_s"": ""0"", ""sensitivity"": ""MAIN""}",3,n_subjects,15,1,15.0,0,15,,

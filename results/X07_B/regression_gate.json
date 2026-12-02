@@ -1,0 +1,27 @@
+{
+  "analysis_class": "EXPLORATORY_POST_G3",
+  "gate_pass": true,
+  "grid": {
+    "max_abs_diff": {
+      "ci_high": 4.9894310905074235e-11,
+      "ci_low": 4.957456667398219e-11,
+      "value": 3.9605652091267984e-11
+    },
+    "numbers": 2916,
+    "pass_gate": true,
+    "rows": 972,
+    "within_tolerance": 2916
+  },
+  "tolerance": 1e-09,
+  "zero": {
+    "max_abs_diff": {
+      "ci_high": 4.74997818855627e-11,
+      "ci_low": 2.999911430379143e-11,
+      "value": 3.9605652091267984e-11
+    },
+    "numbers": 36,
+    "pass_gate": true,
+    "rows": 12,
+    "within_tolerance": 36
+  }
+}

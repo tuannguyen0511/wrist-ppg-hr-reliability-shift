@@ -1,0 +1,16 @@
+{
+  "project": "NCHU_5090_A01",
+  "task": "NCHU_5090_A01-X01",
+  "class": "EXPLORATORY_POST_G3",
+  "scope": "STRICT_DERIVED_ONLY_STEP0_X3_X4_WITH_BLOCKING_REQUIRED_ERROR_COLUMNS",
+  "director_order_date": "2026-11-23",
+  "addendum_sha256": "005bdd18b648c4fd5f414963037d1d20ec4dfb3ddd6485d07de5185dc7abe49d",
+  "bootstrap_seed": 20261123,
+  "bootstrap_draws": 2000,
+  "frozen_outputs_read_only": ["T03", "T03B", "T04", "T04_HF6"],
+  "blocked_branches": ["X1_after_STEP0", "X2", "X5"],
+  "completed_branches_if_preflight_passes": ["X1_STEP0", "X2_source_label_audit_only", "X3", "X4"],
+  "full_X01_completion": false,
+  "new_fitting_enabled": false,
+  "raw_dataset_access_enabled": false
+}

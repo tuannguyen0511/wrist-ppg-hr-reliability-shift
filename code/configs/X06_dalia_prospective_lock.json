@@ -1,0 +1,11 @@
+{
+  "label": "PROSPECTIVE LOCK (X06, 2026-11-25, Director-verified)",
+  "manifest_sha256": "358f5b014c92bff966eeea8dba0fde9c5f5dcd066c4f75008a2072422699d1c1",
+  "historical_anchor": false,
+  "manifest": "Shared_Data/checksums/PPG-DaLiA_UCI495_extracted_manifest.tsv",
+  "raw_archive_historical_sha256": "5772387956e34e2e2dc4c2ddbeb98cb70569d5112fa4c13ee98a17680b84a1f3",
+  "director_reported_entries_verified": 78,
+  "director_reported_extra_files": 0,
+  "x06_verified_subject_pickles": 15,
+  "basis": "Director ruling 2026-11-25, X06-A1-T, Option B"
+}

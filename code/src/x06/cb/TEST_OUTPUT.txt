@@ -1,0 +1,47 @@
+test_actual_archived_pairing_optional (__main__.Tests.test_actual_archived_pairing_optional) ... ok
+test_b1_main_steady (__main__.Tests.test_b1_main_steady) ... ok
+test_bundle_allowlist (__main__.Tests.test_bundle_allowlist) ... ok
+test_final_flags (__main__.Tests.test_final_flags) ... ARCHIVED_T04_81_POINT_PAIRING_PASS ALL_23_SUBJECT_DENOMINATORS_POSITIVE
+SYNTHETIC_B1_MAIN_STEADY_24_ROWS_PASS NO_B2
+SYNTHETIC_BUNDLE_ALLOWLIST_PASS NO_WINDOW_TABLES
+SYNTHETIC_FINAL_FLAGS_PASS PREPROCESSING_DEPENDENT MC_UNSTABLE NO_EVIDENCE
+ok
+test_full_flags_table (__main__.Tests.test_full_flags_table) ... ok
+test_grid_flags (__main__.Tests.test_grid_flags) ... ok
+test_grid_point_and_mc (__main__.Tests.test_grid_point_and_mc) ... SYNTHETIC_FULL_FLAGS_32_ROWS_PASS
+SYNTHETIC_81_POINT_SIGN_CI_MAGNITUDE_GATES_PASS
+MC_DRAW_COMPLETE=20261126
+MC_DRAW_COMPLETE=1
+MC_DRAW_COMPLETE=2
+MC_DRAW_COMPLETE=3
+MC_DRAW_COMPLETE=4
+MC_DRAW_COMPLETE=5
+MC_DRAW_COMPLETE=6
+MC_DRAW_COMPLETE=7
+MC_DRAW_COMPLETE=8
+MC_DRAW_COMPLETE=9
+MC_DRAW_COMPLETE=10
+MC_DRAW_COMPLETE=11
+MC_DRAW_COMPLETE=12
+MC_DRAW_COMPLETE=13
+MC_DRAW_COMPLETE=14
+MC_DRAW_COMPLETE=15
+MC_DRAW_COMPLETE=16
+MC_DRAW_COMPLETE=17
+MC_DRAW_COMPLETE=18
+MC_DRAW_COMPLETE=19
+MC_DRAW_COMPLETE=20
+ok
+test_grid_zero (__main__.Tests.test_grid_zero) ... ok
+test_hf1_and_frozen_engine (__main__.Tests.test_hf1_and_frozen_engine) ... SYNTHETIC_GRID_POINT_AND_21_DRAW_252_ROWS_PASS
+SYNTHETIC_GRID_ZERO_36_ROWS_RC44_BOUNDARY_PASS
+EXPLORATORY_POST_G3 SYNTHETIC_WRAPPER_VS_BRUTE_FORCE_PASS DRAWS=7 POSITIVE_MASS=6 ZERO_MASS=1 ORDER_RESTORED=YES
+ok
+test_mc_sign (__main__.Tests.test_mc_sign) ... ok
+test_one_time_guard (__main__.Tests.test_one_time_guard) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.130s
+
+OK
+SYNTHETIC_MC_SIGN_CONSISTENCY_PASS

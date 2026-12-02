@@ -1,0 +1,19 @@
+test_boundary_gate (__main__.Tests.test_boundary_gate) ... ok
+test_context_no_repad (__main__.Tests.test_context_no_repad) ... ok
+test_full_dry_path (__main__.Tests.test_full_dry_path) ... SYNTHETIC_DRY_RUN_PASS MATCHED_E4=44 MATCHED_GW5=44 RAW_OPENS=4 UNMATCHED=0
+SYNTHETIC_USECOLS_EXACT_CLOCK_GAP_PUBLISH_PASS
+ok
+test_gap_neutral_transition (__main__.Tests.test_gap_neutral_transition) ... ok
+test_grid_actual_frozen_projection (__main__.Tests.test_grid_actual_frozen_projection) ... ok
+test_manifest_and_output_guard (__main__.Tests.test_manifest_and_output_guard) ... ok
+test_synthetic_audit_isolation (__main__.Tests.test_synthetic_audit_isolation) ... ok
+test_timing_projection_rejects_missing_fields (__main__.Tests.test_timing_projection_rejects_missing_fields) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.640s
+
+OK
+FROZEN_GRID_USECOLS_PASS PAIRED_KEYS=35659 DEVICES=2 SUBJECTS=23
+
+PYTHON_AST=PASS
+BASH_SYNTAX=PASS

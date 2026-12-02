@@ -1,0 +1,19 @@
+test_bad_fold (__main__.Tests.test_bad_fold) ... ok
+test_fidelity_subject_weighted (__main__.Tests.test_fidelity_subject_weighted) ... ok
+test_frozen_csv_missing_marker (__main__.Tests.test_frozen_csv_missing_marker) ... ok
+test_grid_reject (__main__.Tests.test_grid_reject) ... ok
+test_hash_manifest (__main__.Tests.test_hash_manifest) ... ok
+test_mini_nested_loso (__main__.Tests.test_mini_nested_loso) ... ok
+test_missing_mask (__main__.Tests.test_missing_mask) ... ok
+test_report_gate_fail (__main__.Tests.test_report_gate_fail) ... ok
+test_threshold_unreachable_stops (__main__.Tests.test_threshold_unreachable_stops) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.621s
+
+OK
+ORIGINAL_HEAD200_VALUEERROR_REPRODUCED=YES
+HEAD200_NUMERIC_PARSE_PASS=200/200
+HEAD200_KEYS_MASK_AND_NUMERIC_EQUIVALENCE=PASS
+REAL_FIDELITY_NOT_COMPUTED
+PYTHON_SYNTAX=PASS

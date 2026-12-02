@@ -1,0 +1,19 @@
+test_exact_adapter_source (__main__.Tests.test_exact_adapter_source) ... ok
+test_grid_projection_and_duplicate (__main__.Tests.test_grid_projection_and_duplicate) ... ok
+test_locked_manifest_rejects_mutation (__main__.Tests.test_locked_manifest_rejects_mutation) ... ok
+test_path_guards (__main__.Tests.test_path_guards) ... ok
+test_publish_preserves_old_files (__main__.Tests.test_publish_preserves_old_files) ... ok
+test_recording_boundary (__main__.Tests.test_recording_boundary) ... ok
+test_sparse_keys_and_head200 (__main__.Tests.test_sparse_keys_and_head200) ... ok
+test_wrist_only_reader (__main__.Tests.test_wrist_only_reader) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.699s
+
+OK
+
+PYTHON_AST=PASS
+BASH_SYNTAX=PASS
+ACTUAL_WESAD_HEAD200=NOT_AVAILABLE_IN_SANDBOX; PC_GATE
+TENSORFLOW_GPU_SYNTHETIC=NOT_RUN_IN_SANDBOX; PC_GATE
+REAL_WESAD_INFERENCE=NOT_RUN

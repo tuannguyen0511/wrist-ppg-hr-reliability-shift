@@ -1,0 +1,23 @@
+{
+  "project_id": "NCHU_5090_A01",
+  "task_id": "NCHU_5090_A01-T04-HF6-HF1",
+  "parent_task": "NCHU_5090_A01-T04-HF6",
+  "gate": "G3_HOLD",
+  "reason": "src/t04_hf6/execute.py put frozen T03 ahead of frozen T04 on sys.path; import pipeline resolved to T03 instead of T04",
+  "change_class": "TECHNICAL_IMPORT_ONLY",
+  "unchanged": [
+    "src/t04/*",
+    "outputs/T04/*",
+    "outputs/T04/checkpoints/*",
+    "outputs/T03/*",
+    "outputs/T03B/*",
+    "src/t04_hf6/patch.py",
+    "bootstrap seed and draw matrix",
+    "G2 manifests and scientific parameters"
+  ],
+  "old_execute_sha256": "04a747b7a96ffdc1c449ffe42407f43f6948e1c9d30fa71b2c2e75b20fbfd777",
+  "new_execute_sha256": "b00634b79ae4ff89e95a5c0c7ec5ee2e43514813094d1bcaf5a4012237d440a5",
+  "outputs": "outputs/T04_HF6/ and reports/NCHU_5090_A01-T04-HF6_REPORT.md as previously ordered",
+  "read_only_sources": true,
+  "no_signal_values_read": true
+}

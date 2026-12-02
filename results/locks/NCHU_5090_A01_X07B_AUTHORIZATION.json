@@ -1,0 +1,12 @@
+{
+  "project": "NCHU_5090_A01",
+  "task": "X07-B",
+  "approved_by": "Tuan",
+  "date": "2026-11-30",
+  "approval_quote": "Đồng ý, phát D-B",
+  "addendum_d_section_7": "APPROVED: supplement HGB_ERR table and one main-text sentence on E1 delta_cohort are mandatory whatever the result; Table 2 row, figure and longer discussion are decided by the PI after seeing results.",
+  "addendum_d_sha256": "0e7ffa3750ccea06b4162bb5dcea5f35723acf3dac3933a723869ca28ae030ed",
+  "g2d_locks_sha256": "dcba191194ced251cc1e082a531cc30078002dc7f98c090a44874fa0eb64fdd2",
+  "target_evaluation_authorized": true,
+  "runs_allowed": 1
+}

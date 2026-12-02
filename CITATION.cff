@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this repository if you use this software."
+title: "Code and aggregate results for wrist-PPG heart-rate reliability under cohort and device shift"
+type: software
+authors:
+  - given-names: "Quoc Tuan"
+    family-names: "Nguyen Diep"
+  - given-names: "Hoang Nhut"
+    family-names: "Huynh"
+  - given-names: "Congo Tak Shing"
+    family-names: "Ching"
+license: MIT
+repository-code: "https://github.com/tuannguyen0511/wrist-ppg-hr-reliability-shift"

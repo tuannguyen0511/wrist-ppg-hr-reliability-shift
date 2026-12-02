@@ -1,0 +1,103 @@
+{
+  "B": 2000,
+  "addenda": [
+    "db3c310291f83804f17e40ff132fbdf5e820614180e9ac55695135cf42253cfb",
+    "a6d1e901a345f05601ccaf18725f164558c36126b7b17cd02d3ddf0bcdaa9d1d",
+    "efd7cc446186f39e877e87e5fcfc26ca7769117f1f59cbe6b1b1224b0a3e88ab"
+  ],
+  "analysis_class": "EXPLORATORY_POST_G3",
+  "ci": "95% percentile, selected set fixed; shared within cohort draws; independent source/target streams",
+  "count_definition": "E1 ECG-valid denominator, E2 selected finite windows; contrasts NA (no single population)",
+  "descriptive_subject_weighted_mae_bpm": {
+    "S_BRIDGE": 3.9464294911074984,
+    "S_NATIVE": 3.9379965053817654
+  },
+  "draw_dtype": "int64",
+  "draw_sha256": {
+    "source": "b6fd518356b76cfc66072e0d40fdfc17bfc1237019d4e49ff0ebe6c5cb0d299a",
+    "target": "dd1c53781e54396a80a6901d69e0e9b922b3214b54cea5c261b8eca39bd3652c"
+  },
+  "g2c_sha256": "b15db1a82b2ed5523b1ef1aa50fe16bd25b79f4cff92a3c0dd582e75a1cacbed",
+  "grid_delta_s": [
+    0,
+    0
+  ],
+  "hf1_wrapper_sha256": "410fdaef9dc3e16094d9277059ea790fb51cfe332941bba17a83899074eb0197",
+  "hf1_zero_mass_draws": "Base E2: zero-mass rows in original draw matrix; E2 contrasts: union of affected row indices; E1 or uncomputed E2: NOT_AVAILABLE. No draws removed; CI handling unchanged.",
+  "manifest_sha256": {
+    "T03": "27affc9d76332bf17db642ef47f237cda4c1143e32c78ce54e8513c38295a6b1",
+    "T04": "de20c458238c9eb0ae271676e9d95f268b3f8484625167fb0c01c65355219094",
+    "T04_HF6": "7c68237fcd923801e61b6eedf0de455d1419c72d91a53901573016776e9795b9",
+    "X06_STAGE": "0a1de885b76020bfc0f9853fa9848c60b51a8736a33fdb695b580fcff6b23a17"
+  },
+  "project": "NCHU_5090_A01",
+  "rank_coverage_units": "fraction; NA for contrasts or unreachable",
+  "rank_target": 0.8,
+  "runner_sha256": "e8508dcebba2c0ca419fcfbac4ddeeed3cd7ac80c2b4ee9efa9443fc49e08bfd",
+  "runtime_seconds": 3.2660000000032596,
+  "seed": 20261126,
+  "source_hashes": {
+    "src/t03/algorithms.py": "4393d9c3f69d7e6dee1725e8f0293e57c2052e23246ddcf6106205438af787e2",
+    "src/t04/locked.py": "4642e55a19e03ca4ff277e7c98a47b4cb769bdeb8097228d46d847cdb9f95fe3",
+    "src/t04/statistics.py": "4fc1cc8ed019b5b596fcc50918639343e887b267bcaf4a952767f58b95a55eb7",
+    "src/t04_hf6/patch.py": "f4b0fb3a0420f6e228a483f26c08d8f7949dfece3557d2b2c7ecca1f04cd5cab"
+  },
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15"
+  ],
+  "source_primary": "S_BRIDGE",
+  "source_sensitivity": "S_NATIVE",
+  "source_stream": 0,
+  "target_ids": [
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20",
+    "P21",
+    "P22",
+    "P23",
+    "P24"
+  ],
+  "target_stream": 1,
+  "task": "X06-C-A-HF1",
+  "tau": {
+    "BELIEF_COMBINED": 0.6763597483967438,
+    "BELIEF_ENTROPY": -1.5572773426541038
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "scipy": "1.13.1",
+    "sklearn": "1.5.2"
+  }
+}

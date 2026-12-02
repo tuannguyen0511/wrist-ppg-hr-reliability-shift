@@ -1,0 +1,16 @@
+{
+  "project": "NCHU_5090_A01",
+  "freeze": "X07_FINAL",
+  "accepted_by": "Director",
+  "date": "2026-11-30",
+  "analysis_class": "EXPLORATORY_POST_G3",
+  "sha256": {
+    "reports/NCHU_5090_A01-X07_FINAL_DIRECTOR_DECISION.md": "35c4c1c07c0ab1f8e5ba1dfc738a7a6be2f622ff6b114795443ade2d0da53b2a",
+    "reports/NCHU_5090_A01-X07-B_REPORT.md": "c0d0dce6832bb2a4878a9e05e38ed12f14420375106331be63b3fa756c5c6982",
+    "outputs/X07_B/SHA256SUMS.txt": "ff487710551d0debe724f14bd6d7eae644ec00a9011b366f4e98850c0d07d1b6",
+    "reports/NCHU_5090_A01_X07B_AUTHORIZATION.json": "6e08939ee9e861781bda94d87e9cacefd66e77091248633d4d12fe121fe5200f",
+    "reports/NCHU_5090_A01_G2D_LOCKS.json": "dcba191194ced251cc1e082a531cc30078002dc7f98c090a44874fa0eb64fdd2",
+    "src/x07/b/run_x07b.py": "beeb06e82f5d8b88c40369b6313544cb14e53c04c9338365b33af946c5ffd476",
+    "src/x07/b/launch_x07b.py": "4a75ff71ec5b24b02ae56ef58cab00299e6dbfad013b4e756b5aa7a615f5e512"
+  }
+}

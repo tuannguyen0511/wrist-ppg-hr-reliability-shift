@@ -1,0 +1,21 @@
+{
+  "project": "NCHU_5090_A01",
+  "gate": "G2-D",
+  "accepted_by": "Director",
+  "date": "2026-11-30",
+  "tau_HGB_ERR": -2.888240285077836,
+  "source_coverage": 0.8000059465359945,
+  "target_evaluation_authorized": false,
+  "sha256": {
+    "plan/08_Addendum_D_HGB_learner.md": "0e7ffa3750ccea06b4162bb5dcea5f35723acf3dac3933a723869ca28ae030ed",
+    "outputs/X07_A/hgb_oof_scores.csv": "3ac42a9bfb24a4686811c71df10ff804b249d045cda9fa6e08d7eaa7b6d1d7c7",
+    "outputs/X07_A/hgb_final_model.joblib": "da99de105955675eeaefe4ce9e223fb811a02f491742fb9d3e785d021d4801e0",
+    "outputs/X07_A/G2D_config.json": "3e42491dcea6d8b938915cc82d39b69e4da6629bdd170a1a0a2b2790274ff17b",
+    "outputs/X07_A/regression_gate.json": "faf1473906787fa2500aeddfb2c852a4962fbf91d87b4fde69d87f5fef3b6ef9",
+    "outputs/X07_A/FILE_OPEN_AUDIT.txt": "3fc1e59aadf6e8359e0b85d146e318063ce88043865f9415e1de301d22c79f5d",
+    "outputs/X07_A/SHA256SUMS.txt": "2adf50225f5ec0f6d40190dbe0484122308f72dbdfdc60074c5bc5cc3b9ee87c",
+    "src/x07/a/run_x07a.py": "1fcd28bcad9769cc20df50cde0d2957db0963bd53b34d04e17c50eae3c31b827",
+    "src/x07/a/launch_x07a.py": "dcf91d716dacb9916aad17cf832a79355991c4899df7bfb8f891def3fa8494f5",
+    "reports/NCHU_5090_A01-X07-A_REPORT.md": "d110a6db32ee3b1849eb015f3be02480cc3e1b16a949c71a334642f29209e0cc"
+  }
+}

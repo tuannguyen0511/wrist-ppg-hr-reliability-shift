@@ -1,0 +1,23 @@
+EXPLORATORY_POST_G3 | SANDBOX TEST OUTPUT
+test_drawwise_contrast (__main__.Tests.test_drawwise_contrast) ... ok
+test_frozen_functions (__main__.Tests.test_frozen_functions) ... ok
+test_idmap_fixture_and_reject_wrong_result (__main__.Tests.test_idmap_fixture_and_reject_wrong_result) ... EXPLORATORY_POST_G3 REFERENCE_HARNESS_VS_BRUTE_FORCE_PASS DRAWS=7
+ok
+test_model_restoration (__main__.Tests.test_model_restoration) ... ok
+test_numeric_markers_and_join (__main__.Tests.test_numeric_markers_and_join) ... ok
+test_path_and_one_time_guard (__main__.Tests.test_path_and_one_time_guard) ... ok
+test_point_and_unreachable (__main__.Tests.test_point_and_unreachable) ... ok
+test_real_archived_regression_optional (__main__.Tests.test_real_archived_regression_optional) ... ok
+test_synthetic_full_belief_path (__main__.Tests.test_synthetic_full_belief_path) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.681s
+
+OK
+SYNTHETIC_IDMAP_HARNESS_PASS (reference double only)
+ARCHIVED_WELCH_REGRESSION_DIFFS={"S_E1": 3.9605652091267984e-11, "S_E2": 0.0, "T_E4_E1": 0.0, "T_E4_E2": 0.0, "T_GW5_E1": 0.0, "T_GW5_E2": 0.0}
+SYNTHETIC_FULL_BELIEF_PATH_36_ROWS_PASS
+ACTUAL_FROZEN_HF6_IDMAP_VS_BRUTE_FORCE=PENDING_PC (patch source absent in sandbox; mandatory preflight)
+ACTUAL_SOURCE_ARM_SUMMARY_REGRESSION=PENDING_PC (archive grid source proxy checked)
+PYTHON_AST_PASS=run_ca.py
+PYTHON_AST_PASS=test_ca.py

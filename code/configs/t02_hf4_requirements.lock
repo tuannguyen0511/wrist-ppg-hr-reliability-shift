@@ -1,0 +1,5 @@
+# NCHU_5090_A01-T02-HF4 G0 audit; Windows Python 3.11.9
+# Use previous HF3 locked scientific dependencies, adding text-only PDF extraction.
+numpy==2.2.6
+scipy==1.15.3
+pypdf==5.9.0

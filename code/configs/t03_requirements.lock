@@ -1,0 +1,5 @@
+# G1 T03 Windows x64 CPython 3.11.9; versions pinned, wheels only.
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.2.3
+scikit-learn==1.6.1

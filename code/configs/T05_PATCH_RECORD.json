@@ -1,0 +1,22 @@
+{
+  "project_id": "NCHU_5090_A01",
+  "task_id": "NCHU_5090_A01-T05",
+  "issued": "2026-11-23",
+  "gate": "G3_APPROVED_G4_PENDING",
+  "role": "EXECUTOR",
+  "scope": "FIGURES_TABLES_NUMBERS_LEDGER_REPRODUCIBILITY_ONLY",
+  "frozen_inputs": {
+    "T03_SHA256SUMS": "27affc9d76332bf17db642ef47f237cda4c1143e32c78ce54e8513c38295a6b1",
+    "T03B_SHA256SUMS": "3eeef790f0bc679dc3ec589eae371dffcf8f0cd80ca2f8ac8eb1941515af257c",
+    "T04_SHA256SUMS": "de20c458238c9eb0ae271676e9d95f268b3f8484625167fb0c01c65355219094",
+    "T04_HF6_SHA256SUMS": "7c68237fcd923801e61b6eedf0de455d1419c72d91a53901573016776e9795b9",
+    "G2": "20_HASHES_DIRECTOR_LOCK",
+    "G3": "reports/NCHU_5090_A01-G3_DIRECTOR_DECISION.md"
+  },
+  "ledger_numeric_tolerance": 1e-12,
+  "plots_dpi": 600,
+  "code_license": "LICENSE_TO_BE_CHOSEN_BY_TUAN",
+  "raw_open_permission": "NONE",
+  "download_or_upload_during_execution": "NONE",
+  "original_outputs_modified": false
+}

@@ -1,0 +1,27 @@
+{
+  "project_id": "NCHU_5090_A01",
+  "task_id": "NCHU_5090_A01-T04-HF6",
+  "gate": "G3_HOLD",
+  "issued": "2026-11-22",
+  "reason": "T04 statistics.bootstrap_p90 used numpy.searchsorted on numeric-order S1..S15; source E2 bootstrap subject lookup failed for S10..S15 and produced NaN source/cohort/total CIs",
+  "patch_class": "DERIVED_STATISTICS_ONLY",
+  "allowed_change": "runtime-only bootstrap_p90 ID-to-original-draw-index dict; output CI fields for source S, delta_cohort, delta_total under E2, plus dependent C5 flags",
+  "frozen_inputs": {
+    "T03_SHA256SUMS.txt": "27affc9d76332bf17db642ef47f237cda4c1143e32c78ce54e8513c38295a6b1",
+    "T03B_SHA256SUMS.txt": "3eeef790f0bc679dc3ec589eae371dffcf8f0cd80ca2f8ac8eb1941515af257c",
+    "T04_SHA256SUMS.txt": "de20c458238c9eb0ae271676e9d95f268b3f8484625167fb0c01c65355219094",
+    "T04_pipeline.py": "e9d3b0bf5853e3874dfebbe62b15c5a1b2a174cd5a31f89ba6c6f84b60c48ba5",
+    "T04_statistics.py": "4fc1cc8ed019b5b596fcc50918639343e887b267bcaf4a952767f58b95a55eb7",
+    "T04_signals.py": "b8c2735f26366e074e4353220ec48883914ea2fd31b46f98e3ff4c995ac4b31e",
+    "T04_locked.py": "4642e55a19e03ca4ff277e7c98a47b4cb769bdeb8097228d46d847cdb9f95fe3"
+  },
+  "bootstrap_seed": 20261120,
+  "bootstrap_draws": 2000,
+  "source_subject_order": "S1,S2,...,S15 (numeric, unchanged)",
+  "target_subject_order": "P02,P03,...,P24 (unchanged)",
+  "identity_tolerance_absolute": 1e-9,
+  "prohibited": ["GalaxyPPG raw/extracted signal reads", "HR.csv", "IBI.csv", "T04 checkpoint changes", "T04 output overwrite", "model inference", "fitting", "threshold changes", "subject time shifts"],
+  "scopes": ["ALL", "STEADY"],
+  "timing_points_per_scope": 81,
+  "review_status": "G3_HOLD_PENDING_DIRECTOR"
+}

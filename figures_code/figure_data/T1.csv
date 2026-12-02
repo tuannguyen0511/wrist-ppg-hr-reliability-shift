@@ -1,0 +1,27 @@
+item,source_file,row_key,csv_record,column,source_value,factor,value,decimals,display,output_row,output_column
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""DaLiA"", ""device"": ""S""}",2,dataset,DaLiA,1,DaLiA,,DaLiA,1,dataset
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""DaLiA"", ""device"": ""S""}",2,device,S,1,S,,S,1,device
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""DaLiA"", ""device"": ""S""}",2,subjects,15,1,15.0,,15,1,subjects
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""DaLiA"", ""device"": ""S""}",2,sessions,NOT_REPORTED,1,NOT_REPORTED,,NOT_REPORTED,1,sessions
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""DaLiA"", ""device"": ""S""}",2,windows,64697,1,64697.0,,64697,1,windows
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""DaLiA"", ""device"": ""S""}",2,ecg_valid_percent,96.51915853903581,1,96.51915853903581,2,96.52,1,ecg_valid_percent
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""DaLiA"", ""device"": ""S""}",2,device_absent_percent,NOT_REPORTED,1,NOT_REPORTED,2,NOT_REPORTED,1,device_absent_percent
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""DaLiA"", ""device"": ""S""}",2,steady_percent,88.40440824149496,1,88.40440824149496,2,88.40,1,steady_percent
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_E4""}",3,dataset,GalaxyPPG,1,GalaxyPPG,,GalaxyPPG,2,dataset
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_E4""}",3,device,T_E4,1,T_E4,,T_E4,2,device
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_E4""}",3,subjects,23,1,23.0,,23,2,subjects
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_E4""}",3,sessions,459,1,459.0,,459,2,sessions
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_E4""}",3,windows,35659,1,35659.0,,35659,2,windows
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_E4""}",3,ecg_valid_percent,97.97807005244118,1,97.97807005244118,2,97.98,2,ecg_valid_percent
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_E4""}",3,device_absent_percent,0.0,1,0.0,2,0.00,2,device_absent_percent
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_E4""}",3,steady_percent,63.694999859782946,1,63.694999859782946,2,63.69,2,steady_percent
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_GW5""}",4,dataset,GalaxyPPG,1,GalaxyPPG,,GalaxyPPG,3,dataset
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_GW5""}",4,device,T_GW5,1,T_GW5,,T_GW5,3,device
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_GW5""}",4,subjects,23,1,23.0,,23,3,subjects
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_GW5""}",4,sessions,459,1,459.0,,459,3,sessions
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_GW5""}",4,windows,35659,1,35659.0,,35659,3,windows
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_GW5""}",4,ecg_valid_percent,97.97807005244118,1,97.97807005244118,2,97.98,3,ecg_valid_percent
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_GW5""}",4,device_absent_percent,2.187386073641998,1,2.187386073641998,2,2.19,3,device_absent_percent
+table cell,data/T05/T1_cohorts_windows.csv,"{""dataset"": ""GalaxyPPG"", ""device"": ""T_GW5""}",4,steady_percent,63.694999859782946,1,63.694999859782946,2,63.69,3,steady_percent
+table cell,data/X04/availability_summary.csv,"{""arm"": ""WELCH"", ""cohort"": ""T_WESAD"", ""delta_e4_s"": ""0"", ""sensitivity"": ""MAIN""}",3,n_subjects,15,1,15.0,,15,4,subjects
+table cell,data/X04/availability_summary.csv,"{""arm"": ""WELCH"", ""cohort"": ""T_WESAD"", ""delta_e4_s"": ""0"", ""sensitivity"": ""MAIN""}",3,n_total,22178,1,22178.0,,22178,4,windows

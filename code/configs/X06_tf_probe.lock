@@ -1,0 +1,151 @@
+absl-py==2.5.1
+appdirs==1.4.4
+astunparse==1.6.3
+attrs==26.1.0
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+click==8.5.1
+cloudpickle==3.1.3
+cryptography==50.0.2
+decorator==5.3.2
+dm-tree==0.1.10
+docker-pycreds==0.4.0
+flatbuffers==25.12.19
+gast==0.7.0
+gitdb==4.0.12
+GitPython==3.2.1
+google-auth==2.63.1
+google-auth-oauthlib==1.0.0
+google-pasta==0.2.0
+grpcio==1.85.4
+h5py==3.16.0
+idna==3.20
+joblib==1.6.0
+keras==2.14.0
+libclang==18.1.1
+Markdown==3.11.3
+markdown-it-py==4.3.0
+MarkupSafe==3.0.4
+mdurl==0.1.2
+ml-dtypes==0.2.0
+namex==0.1.0
+narwhals==2.29.0
+numpy==1.26.4
+oauthlib==4.0.1
+opt_einsum==3.4.0
+optree==0.20.0
+packaging==26.4
+pandas==2.2.3
+pillow==13.0.0
+platformdirs==4.14.8
+protobuf==4.25.9
+psutil==7.2.2
+pyasn1==0.6.5
+pyasn1_modules==0.4.2
+pycparser==3.12
+Pygments==2.21.0
+python-dateutil==4.0.0
+pytz==2026.6
+PyYAML==6.0.4
+requests==2.34.2
+requests-oauthlib==2.0.0
+rich==15.0.0
+scikit-learn==1.5.2
+scipy==1.13.1
+sentry-sdk==3.0.1
+setproctitle==1.3.8
+six==1.17.0
+smmap==5.0.3
+tensorboard==2.14.1
+tensorboard-data-server==0.7.2
+tensorflow==2.14.1
+tensorflow-estimator==2.14.0
+tensorflow-intel==2.14.1
+tensorflow-io-gcs-filesystem==0.31.0
+tensorflow-probability==0.22.1
+termcolor==3.3.0
+tf-keras==2.14.1
+threadpoolctl==3.8.0
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
+wandb==0.16.6
+Werkzeug==3.1.9
+wrapt==1.14.2
+# wheel GitPython==3.2.1 {'sha256': 'd66b0832aa8755c1a84892937282df0befb16c97e5a64aeebd68be9c5e323f53'}
+# wheel Markdown==3.11.3 {'sha256': 'e1a31a112232504d753e5c01bb8c2de90d3f0ba986b063e10770cf7695b09e73'}
+# wheel MarkupSafe==3.0.4 {'sha256': 'fdb4ca07ab75ffadab4a8b135ad59cdbb3156b99310f3d565370da74a15d6bd3'}
+# wheel PyYAML==6.0.4 {'sha256': '0db75f402e99c25239003a499c214a61947b4ef5312af34711d4c63e5c179318'}
+# wheel Pygments==2.21.0 {'sha256': '2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9'}
+# wheel Werkzeug==3.1.9 {'sha256': '6392e50c78460ba618e5b21f08a71f59c99ce99cdc6cf6e3dd7e6ccca8754fab'}
+# wheel absl-py==2.5.1 {'sha256': '721200f2f0e9960f2ca9dc3a2a706b201f5f75d812c158f059cbbe29eeafbdb8'}
+# wheel appdirs==1.4.4 {'sha256': 'a841dacd6b99318a741b166adb07e19ee71a274450e68237b4650ca1055ab128'}
+# wheel astunparse==1.6.3 {'sha256': 'c2652417f2c8b5bb325c885ae329bdf3f86424075c4fd1a128674bc6fba4b8e8'}
+# wheel attrs==26.1.0 {'sha256': 'c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309'}
+# wheel certifi==2026.11.20 {'sha256': '7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f'}
+# wheel cffi==2.1.1 {'sha256': '42f6930c31dc7f50732c9ae793c2786c7b6b044195967bbdde40bb9be81c4cc0'}
+# wheel charset-normalizer==3.5.3 {'sha256': 'cd5422fd4f8a7859846c9289e310dd95c0d1890c31819667942753e510f88f69'}
+# wheel click==8.5.1 {'sha256': '8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37'}
+# wheel cloudpickle==3.1.3 {'sha256': '1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb'}
+# wheel cryptography==50.0.2 {'sha256': '7afa5a6602a9f29af1f3a2965f831bae7c9d5d597b7cbb716d41ab3b7d89879c'}
+# wheel decorator==5.3.2 {'sha256': 'd3fb2a434ac31e231d14175ecbda823d83f26b7e45270cd7cd4d0350264b79e2'}
+# wheel dm-tree==0.1.10 {'sha256': 'a1c82dd4726a16ac6b6f7a77a5fb097ee396fd349ae301407eb5736f15b8fa16'}
+# wheel docker-pycreds==0.4.0 {'sha256': '7266112468627868005106ec19cd0d722702d2b7d5912a28e19b826c3d37af49'}
+# wheel flatbuffers==25.12.19 {'sha256': '7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4'}
+# wheel gast==0.7.0 {'sha256': '99cbf1365633a74099f69c59bd650476b96baa5ef196fec88032b00b31ba36f7'}
+# wheel gitdb==4.0.12 {'sha256': '67073e15955400952c6565cc3e707c554a4eea2e428946f7a4c162fab9bd9bcf'}
+# wheel google-auth==2.63.1 {'sha256': '3c977ca57114a302c2589f3a24be7ca1b6862d30da7619f4230a78809f58a0e9'}
+# wheel google-auth-oauthlib==1.0.0 {'sha256': '95880ca704928c300f48194d1770cf5b1462835b6e49db61445a520f793fd5fb'}
+# wheel google-pasta==0.2.0 {'sha256': 'b32482794a366b5366a32c92a9a9201b107821889935a02b3e51f6b432ea84ed'}
+# wheel grpcio==1.85.4 {'sha256': '0b35526d76f0c4adc5878e9f7a4d9a2904df77c442c78a1c744a8c321bf19d2f'}
+# wheel h5py==3.16.0 {'sha256': '17d1f1630f92ad74494a9a7392ab25982ce2b469fc62da6074c0ce48366a2999'}
+# wheel idna==3.20 {'sha256': 'ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c'}
+# wheel joblib==1.6.0 {'sha256': '3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba'}
+# wheel keras==2.14.0 {'sha256': 'd7429d1d2131cc7eb1f2ea2ec330227c7d9d38dab3dfdf2e78defee4ecc43fcd'}
+# wheel libclang==18.1.1 {'sha256': '4dd2d3b82fab35e2bf9ca717d7b63ac990a3519c7e312f19fa8e86dcc712f7fb'}
+# wheel markdown-it-py==4.3.0 {'sha256': '7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa'}
+# wheel mdurl==0.1.2 {'sha256': '84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8'}
+# wheel ml-dtypes==0.2.0 {'sha256': '832a019a1b6db5c4422032ca9940a990fa104eee420f643713241b3a518977fa'}
+# wheel namex==0.1.0 {'sha256': 'e2012a474502f1e2251267062aae3114611f07df4224b6e06334c57b0f2ce87c'}
+# wheel narwhals==2.29.0 {'sha256': '1c69b3dc30240f6e848c5a673cafc86affa44184ecce721e25b7194663ad10dc'}
+# wheel numpy==1.26.4 {'sha256': 'cd25bcecc4974d09257ffcd1f098ee778f7834c3ad767fe5db785be9a4aa9cb2'}
+# wheel oauthlib==4.0.1 {'sha256': '498a298876e996301950a5b053d12c31628bb7b895db03666430c69ce182eb61'}
+# wheel opt_einsum==3.4.0 {'sha256': '69bb92469f86a1565195ece4ac0323943e83477171b91d24c35afe028a90d7cd'}
+# wheel optree==0.20.0 {'sha256': '4a9fcfd7cc61d4b8f39a483ef920e3573928cc3ca6b33c757be6079a6f5ceb41'}
+# wheel packaging==26.4 {'sha256': '81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2'}
+# wheel pandas==2.2.3 {'sha256': '3fc6873a41186404dad67245896a6e440baacc92f5b716ccd1bc9ed2995ab2c5'}
+# wheel pillow==13.0.0 {'sha256': 'd7710eb676e9bb68965cb045be0d333b4c0d7f9dfbaa7fbf121385b1588683d3'}
+# wheel platformdirs==4.14.8 {'sha256': '1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392'}
+# wheel protobuf==4.25.9 {'sha256': '3683c05154252206f7cb2d371626514b3708199d9bcf683b503dabf3a2e38e06'}
+# wheel psutil==7.2.2 {'sha256': 'eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988'}
+# wheel pyasn1==0.6.5 {'sha256': '4017b0fce125096b8573b39c989fdb1a4b19cf761e683398184550fea0e66587'}
+# wheel pyasn1_modules==0.4.2 {'sha256': '29253a9207ce32b64c3ac6600edc75368f98473906e8fd1043bd6b5b1de2c14a'}
+# wheel pycparser==3.12 {'sha256': 'a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e'}
+# wheel python-dateutil==4.0.0 {'sha256': 'a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c'}
+# wheel pytz==2026.6 {'sha256': '7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3'}
+# wheel requests==2.34.2 {'sha256': '2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0'}
+# wheel requests-oauthlib==2.0.0 {'sha256': '7dd8a5c40426b779b0868c404bdef9768deccf22749cde15852df527e6269b36'}
+# wheel rich==15.0.0 {'sha256': '33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb'}
+# wheel scikit-learn==1.5.2 {'sha256': '6c16d84a0d45e4894832b3c4d0bf73050939e21b99b01b6fd59cbb0cf39163b6'}
+# wheel scipy==1.13.1 {'sha256': '5713f62f781eebd8d597eb3f88b8bf9274e79eeabf63afb4a737abc6c84ad37b'}
+# wheel sentry-sdk==3.0.1 {'sha256': 'feb0c131d2e497842e968f13363ef5f065f61d2517be005328766bc00e28e4b8'}
+# wheel setproctitle==1.3.8 {'sha256': '66aad6ca59e4197d8e49de384474d8b9ecc6e10989523ca7339cecf7ef2a34bf'}
+# wheel six==1.17.0 {'sha256': '4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274'}
+# wheel smmap==5.0.3 {'sha256': 'c106e05d5a61449cf6ba9a1e650227ecfb141590d2a98412103ff35d89fc7b2f'}
+# wheel tensorboard==2.14.1 {'sha256': '3db108fb58f023b6439880e177743c5f1e703e9eeb5fb7d597871f949f85fd58'}
+# wheel tensorboard-data-server==0.7.2 {'sha256': '7e0610d205889588983836ec05dc098e80f97b7e7bbff7e994ebb78f578d0ddb'}
+# wheel tensorflow==2.14.1 {'sha256': '11958d12e39d44a9f5fc753fc312dd1726a8506f2d2606e01421ca4ee9dc5c55'}
+# wheel tensorflow-estimator==2.14.0 {'sha256': '820bf57c24aa631abb1bbe4371739ed77edb11361d61381fd8e790115ac0fd57'}
+# wheel tensorflow-intel==2.14.1 {'sha256': 'dc4b0fb2cf2768104630357e9c06b801163e31db22ef2fd0419a0c09ae2e2315'}
+# wheel tensorflow-io-gcs-filesystem==0.31.0 {'sha256': '4bb37d23f21c434687b11059cb7ffd094d52a7813368915ba1b7057e3c16e414'}
+# wheel tensorflow-probability==0.22.1 {'sha256': '3035b936b028ea10bd3a9589329557f5b2c5ace813a6bff3f59acfe3226eef9b'}
+# wheel termcolor==3.3.0 {'sha256': 'cf642efadaf0a8ebbbf4bc7a31cec2f9b5f21a9f726f4ccbb08192c9c26f43a5'}
+# wheel tf-keras==2.14.1 {'sha256': '903cf3f1739d3f92d2de80e07d2b36b32cc79f60b7affcee09a7f4721c02fca6'}
+# wheel threadpoolctl==3.8.0 {'sha256': 'f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da'}
+# wheel typing_extensions==4.16.0 {'sha256': '481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8'}
+# wheel tzdata==2026.6 {'sha256': '0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec'}
+# wheel urllib3==2.8.0 {'sha256': '0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3'}
+# wheel wandb==0.16.6 {'sha256': '5810019a3b981c796e98ea58557a7c380f18834e0c6bdaed15df115522e5616e'}
+# wheel wheel==0.48.0 {'sha256': '3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab'}
+# wheel wrapt==1.14.2 {'sha256': 'e9773691347205f7d11e7c4395561633285c8d1d691ebfc73ffd64f9072aa22e'}

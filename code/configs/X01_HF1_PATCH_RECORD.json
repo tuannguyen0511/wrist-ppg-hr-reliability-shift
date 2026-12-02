@@ -1,0 +1,15 @@
+{
+  "task_id": "NCHU_5090_A01-X01-HF1",
+  "analysis_class": "EXPLORATORY_POST_G3",
+  "directive_date": "2026-11-24",
+  "basis": "Director errata E1-E3 / frozen Addendum A",
+  "scope": "derived-only; X1 activity standardisation, X2 discrimination, X3 group descriptions, X5 nested LOSO; X01 metadata supersession",
+  "allowed_output_root": "outputs/X01_HF1",
+  "forbidden_inputs": ["Shared_Data", "raw", "extracted", "HR.csv", "IBI.csv"],
+  "frozen_outputs_immutable": ["T03", "T03B", "T04", "T04_HF6", "X01", "G2"],
+  "n_bootstrap": 2000,
+  "bootstrap_seed": 20261123,
+  "train_hyperparameters_C": [0.01, 0.1, 1, 10],
+  "leakage_check": "outer held-out subject excluded from all inner folds",
+  "notes": "X1 missing-group adjustment renormalises pooled shares within each subject's observed groups, preserving equal subject weights. Report count explicitly."
+}

@@ -1,0 +1,12 @@
+{
+  "configs/T05_HF_HISTORY.json": "ef7559fd849519183ad9f375cb2ffdcd7c66e8ca4238e6d85894f229d4753960",
+  "configs/T05_PATCH_RECORD.json": "562b8f2a74cb8bb02cc79102da90ecffffd215de8b2435c48654a903843b2554",
+  "src/t05/download_and_verify.py": "1b8852fd63a6bdffe25a99310e103b9fb6eb994a65d66fc3cbde5ea3f14e843c",
+  "src/t05/generate.py": "b3b7fc1c7f85c89b84ee132c49e22e360a2a6b1a5484eb81e0cba48751476dc4",
+  "src/t05/main.py": "5a43c4d2e9520c51200bdc42303398dedc438e356b418313649f5b504744ecc4",
+  "src/t05/release.py": "d9a4a36b5522a391cc4e6f5b6de19a0b609c314a60f509ff922f95097799264d",
+  "src/t05/run_all.py": "fa2a951af3e3647600f9e6230a2965973ac987c42f647a1acf13ff4076055836",
+  "src/t05/validate.py": "6b7e09736a0aea619aacbad1101b528266638b89bdee9226ae4a3cf2f59a15b7",
+  "src/t05/verify.py": "a9902e80bad4b5e89d53acb4e9880a69c8151064508dc16db75d35c67b15ad34",
+  "tests/t05/test_t05.py": "76912688285c2f2adcb508fdea7e7874a1ea19fae64d3b3cd49ea612c40bd9cf"
+}

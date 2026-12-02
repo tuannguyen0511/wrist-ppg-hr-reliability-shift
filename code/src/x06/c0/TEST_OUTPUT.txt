@@ -1,0 +1,16 @@
+test_amendment_and_target_guards (__main__.Tests.test_amendment_and_target_guards) ... ok
+test_bridge_exact_order (__main__.Tests.test_bridge_exact_order) ... ok
+test_equiv_maxdiff (__main__.Tests.test_equiv_maxdiff) ... ok
+test_manifest_and_output_guard (__main__.Tests.test_manifest_and_output_guard) ... ok
+test_native_and_bridge_adapter (__main__.Tests.test_native_and_bridge_adapter) ... ok
+test_synthetic_full_path_and_stop (__main__.Tests.test_synthetic_full_path_and_stop) ... SYNTHETIC_PATH_PASS MATCHED=34 UNMATCHED=0; RC43_GATE_NO_BRIDGE_PASS
+ok
+test_usecols_and_grid (__main__.Tests.test_usecols_and_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.376s
+
+OK
+
+PYTHON_AST=PASS
+BASH_SYNTAX=PASS
