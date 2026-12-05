@@ -15,6 +15,9 @@ SOURCE_SUPPORTED: stage and analysis-class descriptions from FACTS.md. OBSERVED:
 | `X06_CB` | Exploratory post-G3 (BeliefPPG timing and WESAD) | `b1_wesad.csv`, `decision_flags.csv`, `grid_81.csv`, `mc_draws.csv`, `mc_summary.csv` | `results/X06_CB/SHA256SUMS.txt` |
 | `X07_A` | Exploratory post-G3 (source-only fit; shipped regression gate/manifest only) | `regression_gate.json` | `results/X07_A/SHA256SUMS.txt` |
 | `X07_B` | Exploratory post-G3 (target evaluation) | `decision_flags.csv`, `endpoints_zero.csv`, `grid_81.csv`, `learner_diff_81.csv`, `retained_at_tau_81.csv` | `results/X07_B/SHA256SUMS.txt` |
+| `E01` | Exploratory, after review: wrist side, all-window coverage, mean and median error | `input_hashes.csv`, `ra_per_person_summary.csv`, `ra_wrist_difference.csv`, `ra_wrist_strata.csv`, `rb_contrasts.csv`, `rb_coverage_all_windows.csv`, `rc_error_grid_81.csv`, `rc_error_grid_range.csv`, `rc_error_zero.csv` | `results/E01/SHA256SUMS.txt` |
+| `E02` | Exploratory, after review: retained-set counts | `input_hashes.csv`, `rd_e2_set_counts.csv` | `results/E02/SHA256SUMS.txt` |
+| `E03` | Exploratory, after review: device step split by GW5 output | `input_hashes.csv`, `re_device_step_split.csv` | `results/E03/SHA256SUMS.txt` |
 | `locks` | Scientific lock and authorization metadata; not an endpoint analysis | `NCHU_5090_A01_G2D_LOCKS.json`, `NCHU_5090_A01_X07B_AUTHORIZATION.json`, `NCHU_5090_A01_X07_FINAL_LOCKS.json` | Original source lock chain; no local stage manifest supplied |
 
 ## Observed CSV fields (literal headers)

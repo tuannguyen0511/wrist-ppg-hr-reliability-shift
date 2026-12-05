@@ -1,6 +1,6 @@
-# CNN release assets (planned, not shipped)
+# CNN release assets (attached to the GitHub releases)
 
-SOURCE_SUPPORTED: seven final PyTorch CNN weights from source-only T03B, trained only on PPG-DaLiA; no GalaxyPPG or WESAD data were used. Sizes and SHA-256 recorded by the Director on 2026-12-02. NOT_VERIFIED: the actual weight bytes were not supplied. The files must remain outside the git tree; `*.pt` is ignored. Each is 34,075,318 bytes.
+SOURCE_SUPPORTED: seven final PyTorch CNN weights from source-only T03B, trained only on PPG-DaLiA; no GalaxyPPG or WESAD data were used. Sizes and SHA-256 recorded by the Director on 2026-12-02. The files must remain outside the git tree; `*.pt` is ignored. Each is 34,075,318 bytes.
 
 | Filename | Size (bytes) | SHA-256 |
 |---|---:|---|
@@ -15,15 +15,3 @@ SOURCE_SUPPORTED: seven final PyTorch CNN weights from source-only T03B, trained
 Attribution: Reiss, Indlekofer, Schmidt, Van Laerhoven, “Deep PPG: Large-Scale Heart Rate Estimation with Convolutional Neural Networks,” *Sensors* 19(14):3079, 2019, https://doi.org/10.3390/s19143079; PPG-DaLiA dataset https://doi.org/10.24432/C53890, CC BY 4.0 (recorded). These are trained models, not a copy of the dataset.
 
 Security warning: `.pt` files are Python pickles. Loading untrusted pickles can execute code. Obtain them from a trusted source and verify byte size and SHA-256 before loading. A matching hash proves byte integrity, not safety.
-
-## Attachment procedure (text only; PI approval required)
-
-1. Copy the seven final weights from the approved local workspace to a separate asset directory; rename each to the exact name above. Verify every size and SHA-256 against this table.
-2. After PI approval, use an existing remote GitHub repository and the approved tag `v1.0.0`. Do not create or push anything from this preparation task. Confirm the remote and authenticate interactively in the authorized session.
-3. From the external asset directory, the planned command is:
-
-```text
-gh release create v1.0.0 --title "v1.0.0 - frozen code, aggregate results and CNN weights" cnn_final_rep00_best.pt cnn_final_rep01_best.pt cnn_final_rep02_best.pt cnn_final_rep03_best.pt cnn_final_rep04_best.pt cnn_final_rep05_best.pt cnn_final_rep06_best.pt --repo tuannguyen0511/wrist-ppg-hr-reliability-shift
-```
-
-4. Verify the seven uploaded asset names and sizes against the approved metadata. The release wrapper supports a dry-run asset hash check and a separately confirmed asset operation. No asset was attached or uploaded here.
