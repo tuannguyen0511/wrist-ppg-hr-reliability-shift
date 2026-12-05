@@ -22,7 +22,7 @@ def data_subject(path,expected):
     d=readonly_pickle(path);w=d['signal']['wrist']
     import algorithms
     bvp=algorithms.resample25(np.asarray(w['BVP'],float).ravel(),64)
-    acc=algorithms.resample25(np.asarray(w['ACC'],float)/64.,32)
+    acc=algorithms.resample25(np.asarray(w['ACC'],float),32)  # Stored in g; see CORRECTION.md.
     if acc.ndim!=2 or acc.shape[1]!=3 or len(bvp)<(expected-1)*50+200 or len(acc)<(expected-1)*50+200:
         raise RuntimeError('DALIA_WINDOW_SIGNAL_LENGTH_MISMATCH:'+path.stem)
     return bvp,acc

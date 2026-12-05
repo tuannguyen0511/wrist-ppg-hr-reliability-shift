@@ -1,0 +1,40 @@
+{
+ "WELCH": {
+  "MOSCATO_ADAPT": {
+   "tau": 0.2078208918154853,
+   "subject_weighted_coverage": 0.8000522327718986,
+   "target": 0.8,
+   "tolerance": 0.001
+  }
+ },
+ "CNN": {
+  "NONE": {
+   "tau": null,
+   "reason": "CONSTANT_SCORE_RANK_TIES_BY_TIMESTAMP"
+  },
+  "ACC": {
+   "tau": -0.2462876432156471,
+   "subject_weighted_coverage": 0.7990520059332816,
+   "target": 0.8,
+   "tolerance": 0.001
+  },
+  "PPG_SQI": {
+   "tau": 0.2663045585442941,
+   "subject_weighted_coverage": 0.7998224844844374,
+   "target": 0.8,
+   "tolerance": 0.001
+  },
+  "COMBINED": {
+   "tau": 0.450228841729369,
+   "subject_weighted_coverage": 0.8008610409256743,
+   "target": 0.8,
+   "tolerance": 0.001
+  },
+  "MOSCATO_ADAPT": {
+   "tau": 0.44057469569457264,
+   "subject_weighted_coverage": 0.7994453345807576,
+   "target": 0.8,
+   "tolerance": 0.001
+  }
+ }
+}

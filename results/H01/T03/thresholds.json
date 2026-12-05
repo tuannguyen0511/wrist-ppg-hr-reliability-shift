@@ -1,0 +1,20 @@
+{
+ "ACC": {
+  "tau": -0.2462876432156471,
+  "subject_weighted_coverage": 0.7990520059332816,
+  "target": 0.8,
+  "tolerance": 0.001
+ },
+ "PPG_SQI": {
+  "tau": 0.2663045585442941,
+  "subject_weighted_coverage": 0.7998224844844374,
+  "target": 0.8,
+  "tolerance": 0.001
+ },
+ "COMBINED": {
+  "tau": 0.22841223036001723,
+  "subject_weighted_coverage": 0.800812301616604,
+  "target": 0.8,
+  "tolerance": 0.001
+ }
+}

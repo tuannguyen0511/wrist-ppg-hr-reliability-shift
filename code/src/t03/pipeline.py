@@ -233,7 +233,7 @@ def stage_ppg(path,out,script_sha,audit):
         return doc['rows']
     r=pkl_load(path,audit);bvp,acc,ecg,labels,act=normalized(r,subject)
     # Filter BVP before resampling or resample first? Locked: BVP at 25Hz band-pass 0.5-4Hz on whole session.
-    bvp25=resample25(bvp,64);acc25=resample25(acc/64.,32)
+    bvp25=resample25(bvp,64);acc25=resample25(acc,32)  # Stored in g; see CORRECTION.md.
     sos=signal.butter(4,[.5,4.0],fs=25,btype='bandpass',output='sos')
     bvp25=signal.sosfiltfilt(sos,bvp25)
     rows=[]

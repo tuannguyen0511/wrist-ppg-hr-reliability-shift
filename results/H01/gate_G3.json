@@ -1,0 +1,61 @@
+{
+ "status": "PASS",
+ "report": {
+  "stored_score_max_gap": 5.551115123125783e-16,
+  "stored_score_or_kept_mismatches": 0,
+  "T04_HF6/grid_81.csv": {
+   "rows": 9720,
+   "mismatches": 0,
+   "max_gap": 4.8629684033639514e-12,
+   "first": []
+  },
+  "T04_HF6/secondary_steady_grid_81.csv": {
+   "rows": 9720,
+   "mismatches": 0,
+   "max_gap": 4.892432340579878e-12,
+   "first": []
+  },
+  "T04_HF6/endpoints_primary.csv": {
+   "rows": 12,
+   "mismatches": 0,
+   "max_gap": 2.5195444971988592e-12,
+   "first": []
+  },
+  "T04_HF6/secondary_decision_flags.csv": {
+   "rows": 40,
+   "mismatches": 0,
+   "max_gap": 0.0,
+   "first": []
+  },
+  "T04/secondary_polarity.csv": {
+   "rows": 2,
+   "mismatches": 0,
+   "max_gap": 0.0,
+   "first": []
+  },
+  "T04/secondary_filter_effect.csv": {
+   "rows": 8,
+   "mismatches": 0,
+   "max_gap": 0.0,
+   "first": []
+  },
+  "T04/secondary_per_subject_activity.csv": {
+   "rows": 900,
+   "mismatches": 0,
+   "max_gap": 0.0,
+   "first": []
+  },
+  "T04/risk_coverage_galaxy.csv": {
+   "rows": 820,
+   "mismatches": 0,
+   "max_gap": 0.0,
+   "first": []
+  },
+  "T04/secondary_window_availability.csv": {
+   "rows": 918,
+   "mismatches": 0,
+   "max_gap": 0.0,
+   "first": []
+  }
+ }
+}

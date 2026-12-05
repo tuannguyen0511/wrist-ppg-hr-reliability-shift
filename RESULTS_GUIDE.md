@@ -1,12 +1,14 @@
 # Results guide
 
-SOURCE_SUPPORTED: stage and analysis-class descriptions from FACTS.md. OBSERVED: file inventory, row counts and column names below. No endpoint computation was performed. The confirmatory result is T04_HF6 Welch × Combined; CNN rows are pre-specified secondary; X01, X04, X06 and X07 are exploratory. E1 and E2 are different endpoints; P90_AT_TAU is not E2.
+**Correction notice (v1.2.0):** See [CORRECTION.md](CORRECTION.md) for the unit error, verified original and corrected values, and folder-by-folder supersession status. Use the corrected H01 tables for the affected target results from the original confirmatory analysis. They are post-results corrections, not blind confirmatory results. Legacy exploratory analyses and T05 tables and figures have not been corrected. The table and CSV field inventory below document historical files, not corrected results.
+
+SOURCE_SUPPORTED: stage and analysis-class descriptions from FACTS.md. OBSERVED: file inventory, row counts and column names below. No endpoint computation was performed. The original confirmatory analysis was T04_HF6 Welch × Combined; CNN rows were pre-specified secondary; X01, X04, X06 and X07 were exploratory. These analysis classifications are historical, not classifications of the corrected results. E1 and E2 are different endpoints; P90_AT_TAU is not E2.
 
 | Result folder / stage | Analysis class / role | Main shipped files | Original stage manifest |
 |---|---|---|---|
 | `T03` | Source-only descriptive risk–coverage | `risk_coverage_source.csv` | No local stage SHA256SUMS supplied |
 | `T04` | Target risk–coverage; comparison rows, Welch x Combined primary context; CNN secondary where applicable | `risk_coverage_galaxy.csv` | No local stage SHA256SUMS supplied |
-| `T04_HF6` | Confirmatory: Welch x Combined; CNN rows pre-specified secondary; other comparison/control rows not separately classified in FACTS.md | `SUPERSESSION_LEDGER.csv`, `endpoints_primary.csv`, `grid_81.csv`, `secondary_decision_flags.csv`, `secondary_steady_grid_81.csv` | `results/T04_HF6/SHA256SUMS.txt` |
+| `T04_HF6` | Original confirmatory (affected results superseded): Welch x Combined; CNN rows pre-specified secondary; other comparison/control rows not separately classified in FACTS.md | `SUPERSESSION_LEDGER.csv`, `endpoints_primary.csv`, `grid_81.csv`, `secondary_decision_flags.csv`, `secondary_steady_grid_81.csv` | `results/T04_HF6/SHA256SUMS.txt` |
 | `T05` | Presentation of T04/HF6; T1 descriptive; Welch x Combined primary; CNN rows pre-specified secondary; other comparator rows not separately classified | `tables/S1_steady_full_grid.csv`, `tables/S2_cnn_all_grid.csv`, `tables/T1_cohorts_windows.csv`, `tables/T2_primary_endpoints.csv`, `tables/T3_secondary_all_scores.csv` | No local stage SHA256SUMS supplied |
 | `T05_HF2` | Exploratory presentation of X01 | `tables/S10_EXPLORATORY_POST_G3.csv`, `tables/S9_EXPLORATORY_POST_G3.csv` | No local stage SHA256SUMS supplied |
 | `X01_HF1` | Exploratory post-G3 | `X1_81point_ranges.csv`, `X1_cohort_contrasts.csv`, `X1_exclusion_counts.csv`, `X1_levels.csv`, `X1_per_group_device.csv`, `X2_calibration.csv`, `X2_delta_device_paired.csv`, `X2_discrimination.csv`, `X2_reliability_10bins.csv`, `X3_feature_shift_per_group.csv`, `X3_score_ks_per_group.csv`, `X5_ranges_81.csv`, `X5_results.csv`, `X5_transfer_delta.csv` | No local stage SHA256SUMS supplied |
@@ -20,7 +22,20 @@ SOURCE_SUPPORTED: stage and analysis-class descriptions from FACTS.md. OBSERVED:
 | `E03` | Exploratory, after review: device step split by GW5 output | `input_hashes.csv`, `re_device_step_split.csv` | `results/E03/SHA256SUMS.txt` |
 | `locks` | Scientific lock and authorization metadata; not an endpoint analysis | `NCHU_5090_A01_G2D_LOCKS.json`, `NCHU_5090_A01_X07B_AUTHORIZATION.json`, `NCHU_5090_A01_X07_FINAL_LOCKS.json` | Original source lock chain; no local stage manifest supplied |
 
-## Observed CSV fields (literal headers)
+## Corrected H01 files (v1.2.0)
+
+| Folder | Shipped files | Role |
+|---|---|---|
+| `results/H01/T03/` | `thresholds.json` | Corrected source thresholds |
+| `results/H01/T03B/` | `thresholds_t03b.json` | Corrected source thresholds |
+| `results/H01/T04/` | `risk_coverage_galaxy.csv`, `secondary_filter_effect.csv`, `secondary_polarity.csv` | Corrected target aggregate tables |
+| `results/H01/T04_HF6/` | `endpoints_primary.csv`, `grid_81.csv`, `secondary_decision_flags.csv`, `secondary_steady_decision_flags.csv`, `secondary_steady_grid_81.csv` | Corrected endpoints, grids and flags |
+| `results/H01/` | `gate_G2.json`, `gate_G3.json`, `gate_G4.json` | Supplied correction verification records |
+| `results/locks/` | `ADDENDUM_H.md` | Correction plan and provenance |
+
+The corrected files are supplied byte-for-byte. The root manifest covers them. The original stage manifests remain historical records, not verification of the new H01 files. The H01 code is supplied for inspection and needs the original project layout and inputs. No corrected exploratory results or corrected presentation tables or figures are supplied.
+
+## Observed CSV fields (literal headers; legacy tables)
 
 - `results/T03/risk_coverage_source.csv` (328 aggregate/ledger rows): `actual_coverage`, `kept_windows`, `method`, `p90_bpm`, `reason`, `scope`, `subjects`, `target_coverage`.
 - `results/T04/risk_coverage_galaxy.csv` (820 aggregate/ledger rows): `device`, `arm`, `method`, `target_coverage`, `actual_coverage`, `kept_windows`, `p90_bpm`, `reason`.
