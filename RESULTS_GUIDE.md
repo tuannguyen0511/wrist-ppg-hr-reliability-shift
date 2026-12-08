@@ -33,7 +33,7 @@ SOURCE_SUPPORTED: stage and analysis-class descriptions from FACTS.md. OBSERVED:
 | `results/H01/` | `gate_G2.json`, `gate_G3.json`, `gate_G4.json` | Supplied correction verification records |
 | `results/locks/` | `ADDENDUM_H.md` | Correction plan and provenance |
 
-The corrected files are supplied byte-for-byte. The root manifest covers them. The original stage manifests remain historical records, not verification of the new H01 files. The H01 code is supplied for inspection and needs the original project layout and inputs. The legacy presentation tables have not been replaced.
+The corrected files are supplied byte-for-byte. The root manifest covers them. The original stage manifests remain historical records, not verification of the new H01 files. The H01 code is supplied for inspection and needs the original project layout and inputs. The legacy T05 and T05_HF2 presentation tables are superseded (not replaced) and will not be regenerated. See [T05_MAPPING.md](T05_MAPPING.md) for the corrected file locations and unavailable equivalents.
 
 ## Added in v1.3.0
 

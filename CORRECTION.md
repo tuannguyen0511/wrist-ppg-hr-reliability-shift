@@ -46,10 +46,10 @@ The corrected results from the original confirmatory analysis are in `results/H0
 | `results/T03/` | unaffected | Shipped source-only risk-coverage for NONE, COMBINED, ACC and PPG_SQI; corrected thresholds are in `results/H01/T03/`. |
 | `results/T04/` | superseded (replacement path) | `results/H01/T04/risk_coverage_galaxy.csv`; additional corrected polarity and filter-effect tables are in the same folder. |
 | `results/T04_HF6/` | superseded (replacement path) | `results/H01/T04_HF6/` for corrected endpoints, grids and decision flags. Original supersession ledger and audit are historical records. |
-| `results/T05/` | superseded (replacement pending) | Presentation tables have not been corrected. |
-| `results/T05/tables/` | superseded (replacement pending) | Presentation tables have not been corrected. |
-| `results/T05_HF2/` | superseded (replacement pending) | Exploratory presentation tables have not been corrected. |
-| `results/T05_HF2/tables/` | superseded (replacement pending) | Exploratory presentation tables have not been corrected. |
+| `results/T05/` | superseded (not replaced) | Legacy tables will not be regenerated. See [T05_MAPPING.md](T05_MAPPING.md) for corrected file locations and unavailable equivalents. |
+| `results/T05/tables/` | superseded (not replaced) | Legacy tables will not be regenerated. See [T05_MAPPING.md](T05_MAPPING.md) for corrected file locations and unavailable equivalents. |
+| `results/T05_HF2/` | superseded (not replaced) | Legacy tables will not be regenerated. See [T05_MAPPING.md](T05_MAPPING.md) for corrected file locations and unavailable equivalents. |
+| `results/T05_HF2/tables/` | superseded (not replaced) | Legacy tables will not be regenerated. See [T05_MAPPING.md](T05_MAPPING.md) for corrected file locations and unavailable equivalents. |
 | `results/X01_HF1/` | superseded (replacement path) | `results/H02/X01_HF1/` for the corrected released artifacts. |
 | `results/X04/` | superseded (replacement path) | `results/H02/X04/` for the corrected released artifacts. |
 | `results/X06_C/` | superseded (replacement path) | `results/H02/X06_C/` for the corrected released artifacts. BeliefPPG heart rate and entropy are unaffected. |
