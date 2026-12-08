@@ -1,0 +1,29 @@
+{
+ "status": "COMPLETE",
+ "gate_G2": {
+  "WELCH": 5.995204332975845e-15,
+  "CNN": 2.7755575615628914e-15
+ },
+ "j4_score_reproduction_gap": 5.00155472593633e-13,
+ "tau": {
+  "WELCH": 0.22841223036001723,
+  "CNN": 0.450228841729369
+ },
+ "inputs": {
+  "plan/14_Addendum_J_review_round8.md": "a9fe4cd1baf65ced1d98f5b4d1ba6848ae90b6d550ee5c70e18ca7eeae2f96c2",
+  "src/h04/run_h04.py": "352ce99e51e66db6786a4acca281d994994366a2c167d25ec418739c90820363",
+  "src/h03/run_h03.py": "a380d3ebf4f1f4bb38b34d9d4aa90fecc43a5d22c7836f107c04303bb07e646a",
+  "outputs/H01/corr_root/outputs/T03/windows_dalia.csv": "4bee229a024552040f457a6cdabd15a4202d27fde7c1337a7eca0a3c503899a3",
+  "outputs/H01/corr_root/outputs/T03B/cnn_oof.csv": "ac5afb734fbb4d94342c509e8b993f1ef215afb2a4c1ff0f6f043b9aa3010cdc",
+  "outputs/H01/corr_root/outputs/T04/windows_galaxy.csv": "13fe90ed8b06b31b8b0acf3da3f1bd6671bc249946610cc3f1a8fdb7400997a7",
+  "outputs/H01/corr_root/outputs/T03/model_final.json": "2ecc84dfb267a70b23063ce7dbad95aa94c0c7b525d1cc0ce7e4b266ac2de3d5",
+  "outputs/H01/corr_root/outputs/T03B/models_cnn_arm.json": "dd34f5c48336f8ab860cc2751ffc1f0df7c8ba8234e8f0aaac682d18bc6a95fe"
+ },
+ "outputs": {
+  "j1_labelled_thresholds.csv": "b3422938955e2ebfb763e698b9cb42947f42efa04520c67b35f8e84649779025",
+  "j1c_nested_k4.csv": "a3e0dc13e9f468427524a9c6e4d36e95f54be6bf72c4cac78f872135b2cdd65b",
+  "j2_activity_matching.csv": "2a02ce647aba2731d3561006f6f60bd8a889189b4cfe5f4b1df16a052fb0b5f9",
+  "j3_bca.csv": "fb377d67934f2d01e298762fb4053b6ce75551005ad7ee089a4811fc123289d8",
+  "j4_feature_neutralisation.csv": "c7988b3355ce46a876fc4dd19e48f4383bce1b7541fba5d513be89665030ffc3"
+ }
+}

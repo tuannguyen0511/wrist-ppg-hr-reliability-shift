@@ -1,0 +1,182 @@
+{
+  "B": 2000,
+  "analysis_class": "EXPLORATORY_POST_G3",
+  "ci": "95% percentile; same draws, fixed selected set; nonfinite draw -> NOT_AVAILABLE CI",
+  "draw_dtype": "int16",
+  "draw_sha256": {
+    "source": "3b9b7766aa4723c0afc61df4cb72ebfcf7dc8f9fdab7177eeec8d83ab3412c86",
+    "target": "305b982be8c2e094402561531e2b9f7f5cfa661f64ab1cf63f8dd88df2980c76"
+  },
+  "fallback_used": false,
+  "final_model_predictions_sha256": "15702b868820acba7ad7b9a919782da9e947cce6be880cc2e75e6661763d93c2",
+  "input_and_code_hashes": {
+    "configs/t03_requirements.lock": "8da4b18b94c42a919a433a361dab085c33a2f660ae4f66a599155eb45b3e8942",
+    "outputs/T03/loso_folds.json": "5e8fa52c106e918f08aae033ceb4cc415da87879c5a7490aad32314d9c0bcdce",
+    "outputs/T03/model_final.json": "2ecc84dfb267a70b23063ce7dbad95aa94c0c7b525d1cc0ce7e4b266ac2de3d5",
+    "outputs/T03/thresholds.json": "4855f049a82a14dde55a6c16a847bc9203c40a8922bc35abe611968f955dddf3",
+    "outputs/T03/windows_dalia.csv": "4bee229a024552040f457a6cdabd15a4202d27fde7c1337a7eca0a3c503899a3",
+    "outputs/T04/windows_galaxy.csv": "13fe90ed8b06b31b8b0acf3da3f1bd6671bc249946610cc3f1a8fdb7400997a7",
+    "outputs/T04_HF6/endpoints_primary.csv": "1d3df2e99eb273c25168aeb1261134d00072dd39f6f2e78f3904e108d495823b",
+    "outputs/T04_HF6/grid_81.csv": "91be0f56f4e0a1d2c8415942edc55964d68e17159446f769d538fa962bbe6e5f",
+    "outputs/X07_A/FILE_OPEN_AUDIT.txt": "dc4ec73af0469ea5741ce69ba929535ac4b25c58d743da7073b438717fca1f1f",
+    "outputs/X07_A/G2D_config.json": "9d1bed28f9d1edcb6b3bd544c8fc6e51516c24017d2a6b1d3fa810736e6ecde5",
+    "outputs/X07_A/SHA256SUMS.txt": "86ce4e959df7db4943d08f447efa2bdbb1a4e680771160f13975b902d5862d40",
+    "outputs/X07_A/hgb_final_model.joblib": "a92a9131b29070dd7149a1bfd4b4b7f12a5f6219d2d81db6f51636e1f6127523",
+    "outputs/X07_A/hgb_oof_scores.csv": "3ac42a9bfb24a4686811c71df10ff804b249d045cda9fa6e08d7eaa7b6d1d7c7",
+    "outputs/X07_A/regression_gate.json": "a4b008b3ee022cd0a4bbc0e09ec0b564305d7a002b6f2bd9ec57524707aa5ab9",
+    "plan/08_Addendum_D_HGB_learner.md": "0e7ffa3750ccea06b4162bb5dcea5f35723acf3dac3933a723869ca28ae030ed",
+    "reports/NCHU_5090_A01-X07-A_REPORT.md": "3e56fa5c9f25f6339531eaee1ce2fd25b3c76e682a84e4e8eed744fbc0e06464",
+    "reports/NCHU_5090_A01_G2D_LOCKS.json": "dcba191194ced251cc1e082a531cc30078002dc7f98c090a44874fa0eb64fdd2",
+    "reports/NCHU_5090_A01_X07B_AUTHORIZATION.json": "6e08939ee9e861781bda94d87e9cacefd66e77091248633d4d12fe121fe5200f",
+    "src/t03/algorithms.py": "4393d9c3f69d7e6dee1725e8f0293e57c2052e23246ddcf6106205438af787e2",
+    "src/t04/locked.py": "4642e55a19e03ca4ff277e7c98a47b4cb769bdeb8097228d46d847cdb9f95fe3",
+    "src/t04/statistics.py": "4fc1cc8ed019b5b596fcc50918639343e887b267bcaf4a952767f58b95a55eb7",
+    "src/t04_hf6/patch.py": "f4b0fb3a0420f6e228a483f26c08d8f7949dfece3557d2b2c7ecca1f04cd5cab",
+    "src/x06/ca_hf1/hf1_bootstrap.py": "410fdaef9dc3e16094d9277059ea790fb51cfe332941bba17a83899074eb0197",
+    "src/x06/ca_hf1/run_ca.py": "e8508dcebba2c0ca419fcfbac4ddeeed3cd7ac80c2b4ee9efa9443fc49e08bfd",
+    "src/x07/a/launch_x07a.py": "dcf91d716dacb9916aad17cf832a79355991c4899df7bfb8f891def3fa8494f5",
+    "src/x07/a/run_x07a.py": "3821aac854515ed9cd93212bf9beacc4385546c89ce634e69fcb3e8b00f9e4fa"
+  },
+  "package_hashes": {
+    "README.txt": "0ed634a69a2e2a483b786313d077324fbff3cdbc2ab5f2eacc85198488365f73",
+    "TEST_OUTPUT.txt": "5c0969266c67bd5cac09728f0cd177de6389bd874e2b56fe6a64def38226ba26",
+    "launch_x07b.py": "4a75ff71ec5b24b02ae56ef58cab00299e6dbfad013b4e756b5aa7a615f5e512",
+    "run_x07b.py": "d4c0b9c0f82e12bb5e3d54aa79785b4bbc75851e7568e161393ea99fb4d99ee9",
+    "test_x07b.py": "0d9ec1dcbd7612d94f427adfad0c5d8129f5bbd6c462a940977255801137f732"
+  },
+  "primary_outcome": "POSITIVE_WITH_EVIDENCE",
+  "project": "NCHU_5090_A01",
+  "regression_gate": {
+    "analysis_class": "EXPLORATORY_POST_G3",
+    "gate_pass": true,
+    "grid": {
+      "max_abs_diff": {
+        "ci_high": 4.998668146072305e-11,
+        "ci_low": 4.986588919564383e-11,
+        "value": 4.998668146072305e-11
+      },
+      "numbers": 2916,
+      "pass_gate": true,
+      "rows": 972,
+      "within_tolerance": 2916
+    },
+    "tolerance": 1e-09,
+    "zero": {
+      "max_abs_diff": {
+        "ci_high": 4.74997818855627e-11,
+        "ci_low": 3.33528760165791e-11,
+        "value": 4.0806469314702554e-11
+      },
+      "numbers": 36,
+      "pass_gate": true,
+      "rows": 12,
+      "within_tolerance": 36
+    }
+  },
+  "runtime_seconds": 94.21899999992456,
+  "seed": 20261120,
+  "source_coverage": 0.8000059465359945,
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15"
+  ],
+  "source_spawn_index": 1,
+  "target_ids": [
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20",
+    "P21",
+    "P22",
+    "P23",
+    "P24"
+  ],
+  "task": "X07-B",
+  "tau": {
+    "COMBINED": 0.22841223036001723,
+    "HGB_ERR": -2.888240285077836
+  },
+  "thread_settings": {
+    "BLIS_NUM_THREADS": "1",
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "MKL_DYNAMIC": "FALSE",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_DYNAMIC": "FALSE",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "0",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONUTF8": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "threadpools": [
+    {
+      "architecture": "SkylakeX",
+      "filepath": "A01_ROOT_PLACEHOLDER\\.venv_x07\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.29"
+    },
+    {
+      "architecture": "SkylakeX",
+      "filepath": "A01_ROOT_PLACEHOLDER\\.venv_x07\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.28"
+    },
+    {
+      "filepath": "A01_ROOT_PLACEHOLDER\\.venv_x07\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "user_api": "openmp",
+      "version": null
+    }
+  ],
+  "versions": {
+    "joblib": "1.6.0",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "python": "3.11.9",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3",
+    "threadpoolctl": "3.8.0"
+  }
+}

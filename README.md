@@ -1,16 +1,18 @@
 # Code and aggregate results for wrist-PPG heart-rate reliability under cohort and device shift
 
-**Correction notice (v1.2.0):** A PPG-DaLiA accelerometer unit error was found after all results had been seen. Read [CORRECTION.md](CORRECTION.md) before using any result, table or figure. Corrected target results in `results/H01/` are post-results corrections, not blind confirmatory results. Original affected results are superseded; exploratory corrections and updated presentation tables and figures are pending.
+**Correction notice (v1.2.0):** A PPG-DaLiA accelerometer unit error was found after all results had been seen. Read [CORRECTION.md](CORRECTION.md) before using any result, table or figure. Corrected target results in `results/H01/` are post-results corrections, not blind confirmatory results. Original affected results are superseded; legacy presentation tables remain historical.
+
+**Release notice (v1.3.0):** Corrected exploratory results are in `results/H02/`; analyses specified after the corrected results are in `results/H03/` and `results/H04/`. Updated manuscript figures and their hashes are in `figures_code/v14/`. All results after the correction are post-results values, not blind confirmatory results. See [CORRECTION.md](CORRECTION.md) and [ANALYSIS_LAYERS.md](ANALYSIS_LAYERS.md).
 
 SOURCE_SUPPORTED: This research repository concerns reliability of wrist-PPG heart-rate estimates under a cohort shift (PPG-DaLiA E4 to GalaxyPPG E4) and a paired device shift (GalaxyPPG E4 to Galaxy Watch 5). The original source models and thresholds were frozen before target evaluation. The corrected models and thresholds follow Addendum H after the original results had been seen.
 
-The release provides analysis code, original aggregate results and corrected H01 aggregate results for inspection, together with legacy figure scripts and aggregate figure-data traces. E1 is coverage at the frozen threshold; E2 is P90 absolute HR error at about 80% coverage. The timing sensitivity grid has 81 points (±4 s), with 2,000 person-level bootstrap draws and 95% CIs.
+The release provides analysis code, original and corrected aggregate results (H01 and H02) and post-correction exploratory aggregates (H03 and H04) for inspection, together with legacy figure scripts and aggregate figure-data traces and the v1.3.0 figures. E1 is coverage at the frozen threshold; E2 is P90 absolute HR error at about 80% coverage. The timing sensitivity grid has 81 points (±4 s), with 2,000 person-level bootstrap draws and 95% CIs.
 
 ## Scope and verification
 
 A reader can (a) verify every shipped release file by hash, (b) inspect the full shipped analysis code and locked aggregate results, and (c) regenerate legacy figure data tables from shipped aggregates only where the figure scripts allow it. These figure data tables have not been updated for the correction. Re-running the full pipeline needs the original datasets, which are not shipped. Run `python tools/verify_release.py` from the repository root. OBSERVED: the release manifest covers the repository files except itself. Original stage manifests may reference omitted files and pre-redaction hashes.
 
-Included: original code with the two accelerometer unit corrections, H01 correction code, tests, environment locks, aggregate result tables, original lock records, Addendum H and legacy figure scripts/traces. Excluded: raw data, window-level or subject-level tables, model weights, publisher PDFs and manuscript text. Seven CNN weight files are distributed as release assets, outside the git tree; see RELEASE_ASSETS.md. WESAD is NO_REDISTRIBUTION by project decision; only aggregate results and code are included. The WESAD authors' own terms are NOT_REPORTED. BeliefPPG is not vendored.
+Included: original code with the two accelerometer unit corrections, H01 correction code, H03 and H04 analysis code, tests, environment locks, aggregate result tables, original lock records, Addenda H, I and J, legacy figure scripts/traces and the v1.3.0 figures and scripts. Excluded: raw data, window-level or subject-level tables, model weights, publisher PDFs and manuscript text. Seven CNN weight files are distributed as release assets, outside the git tree; see RELEASE_ASSETS.md. WESAD is NO_REDISTRIBUTION by project decision; only aggregate results and code are included. The WESAD authors' own terms are NOT_REPORTED. BeliefPPG is not vendored.
 
 ## Folder map
 
@@ -25,8 +27,11 @@ Included: original code with the two accelerometer unit corrections, H01 correct
 | X06 | `code/src/x06` | Exploratory BeliefPPG scores |
 | X07 | `code/src/x07/a`, `x07/b` | HGB error-regression source fit and single target evaluation |
 | E01, E02, E03 (v1.1.0) | `code/src/e01`, `e02`, `e03`; `results/E01`, `E02`, `E03` | Exploratory analyses added after review: wrist side, coverage over all windows, mean and median error, retained-set counts, device step split by GW5 output |
-| Manuscript figures (v1.1.0) | `figures_code/manuscript` | Legacy figure scripts; corrected figures pending |
+| Manuscript figures (v1.1.0) | `figures_code/manuscript` | Legacy figure scripts |
 | H01 (v1.2.0) | `code/src/h01`, `results/H01`, `results/locks/ADDENDUM_H.md` | Unit correction and post-results corrected aggregates |
+| H02 (v1.3.0) | `results/H02/` | Corrected exploratory tables and change records |
+| H03 and H04 (v1.3.0) | `code/src/h03`, `code/src/h04`, `results/H03/`, `results/H04/` | Exploratory analyses specified after the corrected results |
+| Figures (v1.3.0) | `figures_code/v14/` | Updated manuscript figures, scripts and figure hashes |
 | Tests / configurations | `code/tests`, `code/configs` | Shipped tests and requirement locks |
 | Results / figures | `results/`, `figures_code/` | Aggregate results and figure scripts/traces |
 

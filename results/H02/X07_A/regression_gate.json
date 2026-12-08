@@ -1,0 +1,11 @@
+{
+  "analysis_class": "EXPLORATORY_POST_G3",
+  "combined_coverage": 0.800812301616604,
+  "combined_tau": 0.22841223036001723,
+  "combined_tau_abs_diff": 0.0,
+  "max_abs_oof_diff": 0.0,
+  "nan_pattern_match": true,
+  "oof_tolerance": 1e-09,
+  "status": "PASS",
+  "tau_tolerance": 1e-12
+}

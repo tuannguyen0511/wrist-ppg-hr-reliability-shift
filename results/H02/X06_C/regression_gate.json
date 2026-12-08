@@ -1,0 +1,13 @@
+{
+  "absolute_differences": {
+    "S_E1": 0.0,
+    "S_E2": 0.0,
+    "T_E4_E1": 1.9596768652263563e-11,
+    "T_E4_E2": 1.8003376567321538e-12,
+    "T_GW5_E1": 3.4788172342814505e-11,
+    "T_GW5_E2": 3.2226665780399344e-11
+  },
+  "analysis_class": "EXPLORATORY_POST_G3",
+  "gate_pass": true,
+  "tolerance": 1e-06
+}

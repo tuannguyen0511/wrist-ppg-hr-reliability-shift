@@ -1,0 +1,141 @@
+{
+  "B": 2000,
+  "addenda": [
+    "db3c310291f83804f17e40ff132fbdf5e820614180e9ac55695135cf42253cfb",
+    "a6d1e901a345f05601ccaf18725f164558c36126b7b17cd02d3ddf0bcdaa9d1d",
+    "efd7cc446186f39e877e87e5fcfc26ca7769117f1f59cbe6b1b1224b0a3e88ab",
+    "9433daeee1e48168288345d7d6a2f6904128f57224ef6b74f4fcdb12c6377bad"
+  ],
+  "analysis_class": "EXPLORATORY_POST_G3",
+  "b1_flag_rule": "Exact X04-C MAIN + STEADY rule; CI excludes zero in each; practical if both point magnitudes meet threshold",
+  "b1_meta": {
+    "MAIN": {
+      "n_source_ids": 15,
+      "n_target_ids": 15,
+      "source_draw_sha256": "a93683b7412aaedf8179f23ff3cb7015c3f34e3fcfc02cd16b421b286fba31c9",
+      "target_draw_sha256": "8cf3406f549dc736b98f3fa60f2dfb0ecd1feabf6a3ed964613c18ca1027e49e"
+    },
+    "STEADY": {
+      "n_source_ids": 15,
+      "n_target_ids": 15,
+      "source_draw_sha256": "a93683b7412aaedf8179f23ff3cb7015c3f34e3fcfc02cd16b421b286fba31c9",
+      "target_draw_sha256": "8cf3406f549dc736b98f3fa60f2dfb0ecd1feabf6a3ed964613c18ca1027e49e"
+    }
+  },
+  "b1_seed": 20261125,
+  "b1_streams": [
+    0,
+    1
+  ],
+  "ca_source_hashes": {
+    "hf1_bootstrap.py": "410fdaef9dc3e16094d9277059ea790fb51cfe332941bba17a83899074eb0197",
+    "run_ca.py": "7f7a5399ad01da485f02c8b926a4cae84a01555b04bf3b2cfffeb975e9f86948",
+    "test_ca.py": "24375b038be17ad79459fb319d0514eb2de56b95771d7da3983248c36b6b9a2a"
+  },
+  "flag_reason_priority": "both grid evidence absent: NO_EVIDENCE; discordant grid evidence or signs: PREPROCESSING_DEPENDENT; otherwise discordant MC sign: MC_UNSTABLE",
+  "g2c_sha256": "20250c0d981fd0edadf4acaced820a33bf2f48fb7afd77663cce21103b570e14",
+  "grid_points": 81,
+  "grid_zero_gate": "PASS",
+  "grid_zero_maxdiff": {
+    "ci_high": 0.0,
+    "ci_low": 0.0,
+    "value": 0.0
+  },
+  "grid_zero_tolerance": 1e-09,
+  "manifest_sha256": {
+    "T03": "789b0a76fe61c1faf7172b77c6fe028a1f0b93aa3b4d156e52c1db8c743c5424",
+    "T04": "b8873132bde9f51bab46a66527eabeb161e2b4578a77d0d1c85a362bda0d4a26",
+    "T04_HF6": "fab19e328448cf7dbaf9a1e041d4fd073f7a6f5debaf5b7223f8976beebe2a9a",
+    "X04_STAGE": "88bdffd14d72ea6571c976cd9ae413327dfe7ac5c9b671b6dc073d9e2037d0d0",
+    "X06_C": "50b015c54c7caa8e78593acf30ccd1849e116057570cde94aea3ca9c6f93e14c",
+    "X06_STAGE": "bc3fc02f4266c1dffeca0b47965362ec309b11f478fd976b04178212c4a1f0e8"
+  },
+  "mc_seeds": [
+    20261126,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "project": "NCHU_5090_A01",
+  "rank_target": 0.8,
+  "runner_sha256": "887103b6eda1afd08aafd30c4e0e852d214dcef5c7d36aec06f596b6f8facb6a",
+  "runtime_seconds": 45.60900000005495,
+  "seed": 20261126,
+  "source_hashes": {
+    "src/t03/algorithms.py": "4393d9c3f69d7e6dee1725e8f0293e57c2052e23246ddcf6106205438af787e2",
+    "src/t04/locked.py": "4642e55a19e03ca4ff277e7c98a47b4cb769bdeb8097228d46d847cdb9f95fe3",
+    "src/t04/statistics.py": "4fc1cc8ed019b5b596fcc50918639343e887b267bcaf4a952767f58b95a55eb7",
+    "src/t04_hf6/patch.py": "f4b0fb3a0420f6e228a483f26c08d8f7949dfece3557d2b2c7ecca1f04cd5cab"
+  },
+  "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15"
+  ],
+  "target_ids": [
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20",
+    "P21",
+    "P22",
+    "P23",
+    "P24"
+  ],
+  "task": "X06-C-B",
+  "tau": {
+    "BELIEF_COMBINED": 0.6763597483964043,
+    "BELIEF_ENTROPY": -1.5572773426541038
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "scipy": "1.13.1",
+    "sklearn": "1.5.2"
+  }
+}

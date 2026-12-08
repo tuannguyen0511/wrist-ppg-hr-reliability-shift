@@ -1,6 +1,6 @@
 # Results guide
 
-**Correction notice (v1.2.0):** See [CORRECTION.md](CORRECTION.md) for the unit error, verified original and corrected values, and folder-by-folder supersession status. Use the corrected H01 tables for the affected target results from the original confirmatory analysis. They are post-results corrections, not blind confirmatory results. Legacy exploratory analyses and T05 tables and figures have not been corrected. The table and CSV field inventory below document historical files, not corrected results.
+**Correction notice (v1.2.0):** See [CORRECTION.md](CORRECTION.md) for the unit error, verified original and corrected values, and folder-by-folder supersession status. Use the corrected H01 tables for the affected target results from the original confirmatory analysis. They are post-results corrections, not blind confirmatory results. Legacy exploratory tables, T05 presentation tables and legacy figure-data files remain historical. Corrected exploratory tables and updated manuscript figures are supplied in v1.3.0 (see below). The table and CSV field inventory below document historical files, not corrected results.
 
 SOURCE_SUPPORTED: stage and analysis-class descriptions from FACTS.md. OBSERVED: file inventory, row counts and column names below. No endpoint computation was performed. The original confirmatory analysis was T04_HF6 Welch × Combined; CNN rows were pre-specified secondary; X01, X04, X06 and X07 were exploratory. These analysis classifications are historical, not classifications of the corrected results. E1 and E2 are different endpoints; P90_AT_TAU is not E2.
 
@@ -33,7 +33,19 @@ SOURCE_SUPPORTED: stage and analysis-class descriptions from FACTS.md. OBSERVED:
 | `results/H01/` | `gate_G2.json`, `gate_G3.json`, `gate_G4.json` | Supplied correction verification records |
 | `results/locks/` | `ADDENDUM_H.md` | Correction plan and provenance |
 
-The corrected files are supplied byte-for-byte. The root manifest covers them. The original stage manifests remain historical records, not verification of the new H01 files. The H01 code is supplied for inspection and needs the original project layout and inputs. No corrected exploratory results or corrected presentation tables or figures are supplied.
+The corrected files are supplied byte-for-byte. The root manifest covers them. The original stage manifests remain historical records, not verification of the new H01 files. The H01 code is supplied for inspection and needs the original project layout and inputs. The legacy presentation tables have not been replaced.
+
+## Added in v1.3.0
+
+| Folder | Content |
+|---|---|
+| `results/H02/` | Corrected exploratory tables in `X01_HF1`, `X04`, `X06_C`, `X06_CB`, `X07_A`, `X07_B`, `E01`, `E02` and `E03`, under the original released file names; `changed_flags.csv` and `aggregate_difference_summary.json` |
+| `results/H03/` | Exploratory analyses specified after the corrected results (Addendum I) |
+| `results/H04/` | Exploratory analyses specified after the corrected results (Addendum J) |
+| `results/locks/` | `ADDENDUM_I.md` and `ADDENDUM_J.md` |
+| `figures_code/v14/` | Updated manuscript figures, scripts and `FIGURE_SHA256.txt` |
+
+All results after the correction are post-results values, not blind confirmatory results. See [ANALYSIS_LAYERS.md](ANALYSIS_LAYERS.md) for the analysis layers and lock hashes. The supplied H02 stage manifests may reference omitted workspace files and pre-redaction hashes. Use the root release manifest for the shipped files. The v14 figure scripts expect the original project layout and scratch aggregate inputs; a complete regeneration from the public tree alone is not verified.
 
 ## Observed CSV fields (literal headers; legacy tables)
 

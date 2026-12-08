@@ -1,0 +1,7 @@
+estimator,contrast,value_pp,ci_low,ci_high,bound_low,bound_high
+WELCH,delta_device_all_windows,-7.791974860583858,-9.1845585463319,-6.48762896968437,,
+WELCH,delta_cohort_all_windows,,,,10.869215305252851,14.337406268380946
+WELCH,delta_total_all_windows,,,,3.0772404446689876,6.545431407797082
+CNN,delta_device_all_windows,-11.937406265311989,-13.436771886999368,-10.360116427193129,,
+CNN,delta_cohort_all_windows,,,,11.962758635186262,15.430949598314356
+CNN,delta_total_all_windows,,,,0.025352369874269698,3.493543333002364

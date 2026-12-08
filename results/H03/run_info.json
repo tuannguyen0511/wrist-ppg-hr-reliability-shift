@@ -1,0 +1,29 @@
+{
+ "status": "COMPLETE",
+ "gate_G1_worst_gap": 3.9605652091267984e-11,
+ "gate_G2_worst_gap": {
+  "WELCH": 5.995204332975845e-15,
+  "CNN": 2.7755575615628914e-15
+ },
+ "tau": {
+  "WELCH": 0.22841223036001723,
+  "CNN": 0.450228841729369
+ },
+ "inputs": {
+  "plan/13_Addendum_I_repair_folds_features.md": "1226c9900284697c3463392a852eaf90e293fe329b0128ff06aef2b447a8d9b9",
+  "src/h03/run_h03.py": "a380d3ebf4f1f4bb38b34d9d4aa90fecc43a5d22c7836f107c04303bb07e646a",
+  "outputs/H01/corr_root/outputs/T03/windows_dalia.csv": "4bee229a024552040f457a6cdabd15a4202d27fde7c1337a7eca0a3c503899a3",
+  "outputs/H01/corr_root/outputs/T03B/cnn_oof.csv": "ac5afb734fbb4d94342c509e8b993f1ef215afb2a4c1ff0f6f043b9aa3010cdc",
+  "outputs/H01/corr_root/outputs/T04/windows_galaxy.csv": "13fe90ed8b06b31b8b0acf3da3f1bd6671bc249946610cc3f1a8fdb7400997a7",
+  "outputs/H01/corr_root/outputs/T03/model_final.json": "2ecc84dfb267a70b23063ce7dbad95aa94c0c7b525d1cc0ce7e4b266ac2de3d5",
+  "outputs/H01/corr_root/outputs/T03/loso_folds.json": "5e8fa52c106e918f08aae033ceb4cc415da87879c5a7490aad32314d9c0bcdce",
+  "outputs/H01/corr_root/outputs/T03B/models_cnn_arm.json": "dd34f5c48336f8ab860cc2751ffc1f0df7c8ba8234e8f0aaac682d18bc6a95fe"
+ },
+ "outputs": {
+  "i1_fold_models.csv": "e7dbb6ef3630f112ae3b910ef8c9d5621f7801e7e1c8853ecd7abf289406473d",
+  "i2_i3_repair.csv": "e7627507aece25014fcf3d05230bbf8a780de142485e5d5b8475fc57417f7c98",
+  "i4_feature_levels.csv": "4c504d052cdfdd27276139033a3b48e8234f2a0642f28fadb5f05dd26240b32b",
+  "i4_feature_smd.csv": "f4c09a4cfd5ed4d142186464444977bbf09877022a47cdecf7afef0268d83e8a",
+  "i4_logit_contributions.csv": "3e6686b5b054a4fafdba6e64f5bb28b06f319e5d7ec46348070ace35e9912c84"
+ }
+}
