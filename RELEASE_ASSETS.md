@@ -1,4 +1,6 @@
-# CNN release assets (attached to the GitHub releases)
+# CNN release assets (attached to GitHub release v1.0.0 only)
+
+The seven CNN weight files are attached only to [release v1.0.0](https://github.com/tuannguyen0511/wrist-ppg-hr-reliability-shift/releases/tag/v1.0.0) and have not changed since.
 
 SOURCE_SUPPORTED: seven final PyTorch CNN weights from source-only T03B, trained only on PPG-DaLiA; no GalaxyPPG or WESAD data were used. Sizes and SHA-256 recorded by the Director on 2026-12-02. The files must remain outside the git tree; `*.pt` is ignored. Each is 34,075,318 bytes.
 

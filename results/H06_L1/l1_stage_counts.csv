@@ -1,0 +1,4 @@
+arm,participants,windows,ECG_valid_windows,windows_with_HR,usable_windows,usable_scored_windows,accepted_at_tau,tau,E2_retained_windows,E2_coverage_percent,E2_participants,final_C,outer_C_0.01_count,outer_C_0.1_count,outer_C_1_count,outer_C_10_count,finite_SC_usable,finite_R21_usable,finite_SE_usable,finite_SK_usable,finite_KU_usable,finite_AC_usable,finite_A_RMS_usable,finite_A_SDMAX_usable,finite_A_SC_usable,finite_A_DIST_usable
+S,15,64697,62445,64694,62442,62442,50119,0.228515625,50075,80.0005563721589,15,0.01,15,0,0,0,62442,62057,62442,62442,62442,62442,62442,62442,62431,62431
+T_E4,23,35716,35040,35716,35040,35040,32355,0.228515625,28038,80.0005965635795,23,0.01,0,0,0,0,35040,34912,35040,35040,35040,35040,35040,35040,35027,35027
+T_GW5,23,35716,35040,34547,33885,33885,29804,0.228515625,28030,79.9993665828338,23,0.01,0,0,0,0,33885,33324,33885,33885,33885,33885,33885,33885,33885,33885

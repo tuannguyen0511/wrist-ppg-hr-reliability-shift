@@ -45,7 +45,76 @@ The corrected files are supplied byte-for-byte. The root manifest covers them. T
 | `results/locks/` | `ADDENDUM_I.md` and `ADDENDUM_J.md` |
 | `figures_code/v14/` | Updated manuscript figures, scripts and `FIGURE_SHA256.txt` |
 
-All results after the correction are post-results values, not blind confirmatory results. See [ANALYSIS_LAYERS.md](ANALYSIS_LAYERS.md) for the analysis layers and lock hashes. The supplied H02 stage manifests may reference omitted workspace files and pre-redaction hashes. Use the root release manifest for the shipped files. The v14 figure scripts expect the original project layout and scratch aggregate inputs; a complete regeneration from the public tree alone is not verified.
+All results released in v1.3.0 after the correction are post-results values, not blind confirmatory results. See [ANALYSIS_LAYERS.md](ANALYSIS_LAYERS.md) for the analysis layers and lock hashes. The supplied H02 stage manifests may reference omitted workspace files and pre-redaction hashes. Use the root release manifest for the shipped files. The v14 figure scripts expect the original project layout and scratch aggregate inputs; a complete regeneration from the public tree alone is not verified.
+
+## Added in v1.4.0
+
+The new files are listed below. Analysis status and lock hashes are in [ANALYSIS_LAYERS.md](ANALYSIS_LAYERS.md). H07_N contains the only blind result, the locked Welch motion prediction on WildPPG (preset criterion not met, FAIL). H05 and H06 are exploratory after corrected results; H08_O and H09_P are exploratory after the WildPPG results. The WildPPG CNN evaluation is not blind.
+
+| File | Content |
+|---|---|
+| `code/src/h05/run_h05.py` | Addendum K analysis script. |
+| `code/src/h06_l1/run_l1.py` | Addendum L independent reimplementation script. |
+| `code/src/h06_l2/run_l2.py` | Addendum L motion-only coverage prediction script. |
+| `code/src/h07_n/n0_schema.py` | Addendum N WildPPG schema inspection script. |
+| `code/src/h07_n/run_n.py` | Addendum N external evaluation script. |
+| `code/src/h08_o/run_o.py` | Addendum O analysis script with amendment 1 reproduction gate. |
+| `code/src/h09_p/run_p_r2.py` | Addendum P analysis script; version that produced the released results. |
+| `figures_code/v18/FIGURE_SHA256.txt` | SHA-256 values for the figure set. |
+| `figures_code/v18/figures/fig1_design.pdf` | Study design figure, identical to v14. |
+| `figures_code/v18/figures/fig2_decomposition.pdf` | Decomposition figure, identical to v14. |
+| `figures_code/v18/figures/fig6_ranking_calibration.pdf` | Ranking and calibration figure, identical to v14. |
+| `figures_code/v18/figures/graphical_abstract.pdf` | Graphical abstract for observed and predicted coverage. |
+| `figures_code/v18/graphical_abstract.py` | Graphical abstract generation script. |
+| `results/H05/k1_resting_ecg_hr.csv` | Aggregate resting ECG heart-rate summaries. |
+| `results/H05/k1_unit_audit.csv` | Accelerometer scale, magnitude and sampling-rate audit summaries. |
+| `results/H05/k2_motion_strata.csv` | Motion stratum boundaries, endpoints, intervals and counts. |
+| `results/H05/k3_retrained_without_feature.csv` | Feature-ablation scores, source discrimination, thresholds and endpoints. |
+| `results/H05/k4_person_risk_rule.csv` | Person-level risk rule split summaries and exceedance shares. |
+| `results/H05/run_info.json` | Run status, gate and input/output provenance metadata. |
+| `results/H06_L1/DECISIONS.md` | Implementation decisions and analysis conventions. |
+| `results/H06_L1/l1_endpoints.csv` | Independent reimplementation aggregate endpoints and steps. |
+| `results/H06_L1/l1_stage_counts.csv` | Aggregate stage and feature-availability counts and threshold metadata. |
+| `results/H06_L2/l2_forecast.csv` | Motion-based coverage forecasts, observed coverage, errors and intervals. |
+| `results/H06_L2/l2_gw5_residual.csv` | GW5 stratum forecasts, residuals and output-adjusted summaries. |
+| `results/H06_L2/l2_strata.csv` | Source stratum coverage, target weights and counts. |
+| `results/H06_L2/run_info.json` | Run status, gate and input/output provenance metadata. |
+| `results/H07_N/DECISIONS.md` | Implementation decisions and analysis conventions. |
+| `results/H07_N/forecast_lock.json` | Forecast filename, SHA-256 and pre-ECG stage record. |
+| `results/H07_N/n1_forecast.csv` | External evaluation coverage forecasts, observed values, errors, intervals and outcomes. |
+| `results/H07_N/n1_forecast_only.csv` | Pre-ECG forecast table and output-adjusted forecasts. |
+| `results/H07_N/n2_strata.csv` | Motion-stratum coverage, error, score shift and counts. |
+| `results/H07_N/n3_endpoints.csv` | Aggregate endpoints, contrasts, intervals and retained-set counts. |
+| `results/H07_N/stage_counts.csv` | Aggregate scheduled, valid, available and accepted window counts. |
+| `results/H08_O/DECISIONS.md` | Implementation decisions and analysis conventions. |
+| `results/H08_O/o1_no_sc_se.csv` | Feature-ablation forecasts, endpoint summaries and intervals. |
+| `results/H08_O/o3_gw5_e4_placement.csv` | GW5 forecasts by accelerometer placement, observed coverage and errors. |
+| `results/H08_O/o4a_alignment.csv` | Aggregate alignment shift and early/late recording summaries. |
+| `results/H08_O/o4b_channels.csv` | Channel-specific aggregate coverage and heart-rate error endpoints. |
+| `results/H08_O/o4c_reference.csv` | ECG reference heart-rate distribution and extreme-value shares. |
+| `results/H08_O/o4d_acc_floor.csv` | Acceleration magnitude percentiles, below-cut shares and resolution metadata. |
+| `results/H08_O/o5_calibration.csv` | Calibration intercepts, slopes and bootstrap intervals. |
+| `results/H08_O/o6_conformal.csv` | Conformal risk-rule split summaries, coverage and exceedance shares. |
+| `results/H08_O/run_info.json` | Run status, gate and input/output provenance metadata. |
+| `results/H09_P/DECISIONS.md` | Implementation decisions and analysis conventions. |
+| `results/H09_P/p1_cnn_wildppg.csv` | Welch and CNN external endpoints, forecasts, errors, intervals and outcomes. |
+| `results/H09_P/p1_strata.csv` | Welch and CNN endpoints by motion stratum. |
+| `results/H09_P/p2_noncancelling.csv` | Non-cancelling and signed prediction errors, stratum terms and source half-split summaries. |
+| `results/H09_P/p3_curves.csv` | Aggregate risk-coverage curve points and intervals. |
+| `results/H09_P/p3_summary.csv` | Risk at selected coverage levels, area summaries, differences and attainable coverage. |
+| `results/H09_P/p4_table3_holm.csv` | Stratum contrasts, bootstrap intervals and Holm-adjusted p values. |
+| `results/H09_P/p4_tests.csv` | Spline Wald tests, bootstrap metadata, knots and Holm-adjusted joint p values. |
+| `results/H09_P/run_info.json` | Run status, gate and input/output provenance metadata. |
+| `results/locks/ADDENDUM_K.md` | Unchanged locked Addendum K protocol. |
+| `results/locks/ADDENDUM_L.md` | Unchanged locked Addendum L protocol. |
+| `results/locks/ADDENDUM_N.md` | Unchanged locked Addendum N protocol. |
+| `results/locks/ADDENDUM_O.md` | Unchanged locked Addendum O protocol. |
+| `results/locks/ADDENDUM_O_AMENDMENT_1.md` | Unchanged locked Addendum O Amendment 1 protocol. |
+| `results/locks/ADDENDUM_P.md` | Unchanged locked Addendum P protocol. |
+
+The H06_L1 run_info.json and H07_N run_info.json and schema listing are omitted because they contain participant metadata or file lists. Other run_info.json files may reference omitted inputs. The new analysis scripts require the original project layout, inputs and modules. They are supplied for inspection and cannot be run from this repository alone. The H09_P results were produced by `code/src/h09_p/run_p_r2.py`. Two earlier versions stopped on technical errors (a path error and a serialization error) before publishing results; no method, seed, model or threshold was changed. Those versions are not shipped.
+
+The current figures are in `figures_code/v18/`. The fig1, fig2 and fig6 PDFs are byte-identical to their v14 counterparts; their scripts remain in `figures_code/v14/`. The graphical abstract is new. WildPPG-derived aggregate tables (all of `results/H07_N/`, and WildPPG rows or WildPPG-only tables in `results/H08_O/` and `results/H09_P/`) and the graphical abstract are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 ## Observed CSV fields (literal headers; legacy tables)
 

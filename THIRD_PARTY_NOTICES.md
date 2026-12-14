@@ -30,6 +30,9 @@ SOFTWARE.
 ## Datasets
 PPG-DaLiA and GalaxyPPG: CC BY 4.0 as recorded in FACTS.md. WESAD: NO_REDISTRIBUTION by project decision C22; authors' terms NOT_REPORTED. See DATA_ACCESS.md for dataset citations. No datasets are shipped.
 
+## WildPPG
+Meier, Demirel, Holz, "WildPPG: A Real-World PPG Dataset of Long Continuous Recordings," NeurIPS 2024 Datasets and Benchmarks. https://doi.org/10.52202/079017-0073. Dataset: https://polybox.ethz.ch/index.php/s/NWTuyNojU7aya1y. Recorded licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). No WildPPG dataset files are shipped. WildPPG-derived aggregate tables (all of `results/H07_N/`, and WildPPG rows or WildPPG-only tables in `results/H08_O/` and `results/H09_P/`) and the graphical abstract are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The MIT licence covers code only.
+
 ## Independent implementation and methodological attribution
 Moscato et al., *Sensors* 22(15):5831, 2022. https://doi.org/10.3390/s22155831. `MOSCATO_ADAPT` is the project's independent implementation, not the authors' code.
 

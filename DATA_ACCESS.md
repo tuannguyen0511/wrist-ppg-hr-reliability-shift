@@ -10,3 +10,6 @@ Reiss, Indlekofer, Schmidt, Van Laerhoven, “Deep PPG: Large-Scale Heart Rate E
 
 ## WESAD
 Schmidt, Reiss, Duerichen, Marberger, Van Laerhoven, ICMI 2018. https://doi.org/10.1145/3242969.3242985. Project decision C22: NO_REDISTRIBUTION; authors’ redistribution terms NOT_REPORTED. This repository contains no data from it (no dataset files; aggregate results and independent code only).
+
+## WildPPG
+Meier, Demirel, Holz, "WildPPG: A Real-World PPG Dataset of Long Continuous Recordings," NeurIPS 2024 Datasets and Benchmarks. https://doi.org/10.52202/079017-0073. Dataset: https://polybox.ethz.ch/index.php/s/NWTuyNojU7aya1y. Recorded licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). No WildPPG data, window-level or participant-level tables are shipped. WildPPG-derived aggregate tables (all of `results/H07_N/`, and WildPPG rows or WildPPG-only tables in `results/H08_O/` and `results/H09_P/`) and the graphical abstract are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The MIT licence covers code only.
